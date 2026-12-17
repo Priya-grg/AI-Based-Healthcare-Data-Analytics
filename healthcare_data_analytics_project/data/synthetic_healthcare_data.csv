@@ -1,0 +1,1801 @@
+patient_id,age,gender,bmi,glucose,systolic_bp,diastolic_bp,physical_activity,smoking_status,family_history,educational_demo_outcome,age_group,bmi_category,bp_category
+SYN00001,24,Female,39.3,123,125,84,Low,No,No,1,18-29,30+,Below 130
+SYN00002,70,Female,22.1,128,118,83,Low,No,No,1,60+,18.5-24.9,Below 130
+SYN00003,62,Female,27.9,89,124,66,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00004,47,Female,21.4,132,117,80,Low,Yes,Yes,0,45-59,18.5-24.9,Below 130
+SYN00005,47,Female,23.5,115,128,84,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00006,76,Female,24.2,77,161,76,High,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00007,23,Female,22.0,107,120,85,High,No,No,0,18-29,18.5-24.9,Below 130
+SYN00008,65,Female,22.0,151,131,81,Moderate,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00009,31,Female,26.7,159,162,90,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00010,24,Male,21.2,132,116,89,Moderate,No,No,0,18-29,18.5-24.9,Below 130
+SYN00011,53,Female,31.9,79,159,83,Low,No,Yes,0,45-59,30+,Higher systolic (140+)
+SYN00012,84,Male,22.7,126,126,65,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00013,68,Male,42.1,136,158,102,Low,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN00014,69,Female,25.2,132,140,79,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00015,66,Male,27.9,134,132,80,High,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00016,71,Female,20.8,122,125,77,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00017,52,Female,36.4,110,115,75,High,No,No,0,45-59,30+,Below 130
+SYN00018,26,Female,33.3,95,127,100,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN00019,75,Female,29.0,65,142,98,Moderate,Yes,Yes,0,60+,25-29.9,Higher systolic (140+)
+SYN00020,48,Female,20.5,122,126,86,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00021,52,Female,28.6,117,120,80,Moderate,Yes,No,0,45-59,25-29.9,Below 130
+SYN00022,43,Male,21.7,128,121,88,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN00023,30,Female,35.1,75,144,82,Low,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00024,81,Male,31.7,130,148,79,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN00025,71,Male,28.0,170,114,85,Low,No,No,1,60+,25-29.9,Below 130
+SYN00026,61,Male,16.0,114,114,76,Moderate,Yes,No,0,60+,Below 18.5,Below 130
+SYN00027,45,Female,22.4,110,133,84,Low,Yes,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00028,73,Male,31.1,121,153,83,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN00029,55,Male,33.8,169,147,88,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00030,48,Male,33.3,83,103,74,Low,No,No,0,45-59,30+,Below 130
+SYN00031,48,Female,19.2,118,121,90,Moderate,Yes,No,0,45-59,18.5-24.9,Below 130
+SYN00032,33,Male,29.1,90,109,70,Low,Yes,Yes,0,30-44,25-29.9,Below 130
+SYN00033,24,Male,32.8,97,121,74,High,No,No,0,18-29,30+,Below 130
+SYN00034,55,Female,18.9,111,155,75,Moderate,Yes,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00035,78,Female,27.5,150,100,68,Moderate,Yes,No,1,60+,25-29.9,Below 130
+SYN00036,22,Female,28.9,162,97,93,Low,No,No,0,18-29,25-29.9,Below 130
+SYN00037,76,Male,25.9,125,111,69,High,No,No,0,60+,25-29.9,Below 130
+SYN00038,74,Female,17.9,101,131,73,Moderate,Yes,Yes,0,60+,Below 18.5,Elevated systolic (130-139)
+SYN00039,36,Female,25.8,182,137,96,Moderate,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00040,60,Male,25.8,100,134,74,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00041,29,Female,26.7,96,147,79,Moderate,Yes,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00042,69,Female,24.6,65,94,69,High,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00043,65,Male,25.2,151,147,91,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00044,42,Male,27.3,139,120,91,Low,No,No,0,30-44,25-29.9,Below 130
+SYN00045,22,Male,29.8,180,139,90,Low,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00046,84,Male,25.9,73,102,87,Low,Yes,No,0,60+,25-29.9,Below 130
+SYN00047,48,Female,25.4,153,126,82,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00048,78,Male,28.0,114,130,75,High,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00049,64,Male,17.5,135,147,71,High,No,Yes,0,60+,Below 18.5,Higher systolic (140+)
+SYN00050,70,Female,30.0,66,97,96,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00051,69,Female,27.5,153,127,90,Low,No,No,0,60+,25-29.9,Below 130
+SYN00052,31,Female,27.7,134,106,73,High,No,No,0,30-44,25-29.9,Below 130
+SYN00053,42,Female,32.5,111,135,81,Low,Yes,No,0,30-44,30+,Elevated systolic (130-139)
+SYN00054,49,Female,17.3,130,140,77,Low,Yes,No,0,45-59,Below 18.5,Higher systolic (140+)
+SYN00055,51,Female,17.2,91,149,67,Moderate,No,No,0,45-59,Below 18.5,Higher systolic (140+)
+SYN00056,20,Male,28.9,96,116,83,Low,No,No,0,18-29,25-29.9,Below 130
+SYN00057,55,Female,27.5,99,143,76,High,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00058,28,Male,28.4,65,150,70,High,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN00059,68,Male,25.1,136,96,63,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00060,64,Male,31.0,145,137,62,Moderate,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN00061,80,Male,32.3,92,143,77,Moderate,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN00062,68,Female,30.0,122,121,80,Low,No,No,0,60+,25-29.9,Below 130
+SYN00063,42,Male,26.1,105,104,70,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00064,83,Female,16.5,121,143,89,Moderate,Yes,No,0,60+,Below 18.5,Higher systolic (140+)
+SYN00065,45,Male,31.5,94,104,80,High,No,No,0,45-59,30+,Below 130
+SYN00066,40,Female,33.9,87,123,88,Low,Yes,No,0,30-44,30+,Below 130
+SYN00067,79,Female,30.9,141,125,79,Low,Yes,No,0,60+,30+,Below 130
+SYN00068,43,Male,22.9,110,139,72,Moderate,No,Yes,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00069,23,Female,31.0,169,115,82,Moderate,No,No,0,18-29,30+,Below 130
+SYN00070,49,Male,32.0,113,114,66,Moderate,No,No,0,45-59,30+,Below 130
+SYN00071,72,Female,35.6,86,128,87,High,Yes,Yes,0,60+,30+,Below 130
+SYN00072,30,Female,22.9,146,144,70,Low,Yes,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN00073,49,Male,26.3,130,167,92,Moderate,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00074,26,Male,31.4,132,99,77,Low,No,Yes,0,18-29,30+,Below 130
+SYN00075,64,Female,27.8,145,132,94,Low,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00076,50,Female,21.7,94,106,68,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00077,40,Female,29.7,108,144,73,Moderate,Yes,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00078,33,Male,30.5,107,109,86,Moderate,Yes,No,0,30-44,30+,Below 130
+SYN00079,56,Male,28.0,76,114,95,Moderate,No,Yes,0,45-59,25-29.9,Below 130
+SYN00080,63,Female,28.6,105,115,101,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00081,81,Female,26.2,149,125,81,High,No,No,0,60+,25-29.9,Below 130
+SYN00082,47,Female,35.2,119,132,103,Low,No,Yes,0,45-59,30+,Elevated systolic (130-139)
+SYN00083,28,Female,22.8,74,135,78,Low,No,Yes,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00084,74,Male,24.4,68,126,94,Moderate,Yes,No,0,60+,18.5-24.9,Below 130
+SYN00085,60,Male,27.6,159,102,70,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00086,65,Female,32.1,109,139,86,High,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN00087,24,Male,19.7,94,125,53,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN00088,39,Female,20.7,104,147,68,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN00089,70,Female,16.9,71,113,87,High,No,No,0,60+,Below 18.5,Below 130
+SYN00090,74,Female,27.7,152,97,65,Moderate,Yes,Yes,0,60+,25-29.9,Below 130
+SYN00091,47,Female,21.7,101,125,86,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00092,72,Female,25.5,150,149,92,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00093,75,Male,30.9,113,129,75,Low,No,Yes,0,60+,30+,Below 130
+SYN00094,44,Male,24.2,152,122,69,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN00095,79,Female,28.7,119,110,75,High,No,No,0,60+,25-29.9,Below 130
+SYN00096,37,Male,25.9,136,158,69,Low,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00097,34,Male,31.0,132,107,80,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN00098,64,Male,30.0,129,113,82,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00099,61,Male,23.9,122,136,77,High,No,Yes,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00100,27,Female,26.6,105,93,101,High,No,No,0,18-29,25-29.9,Below 130
+SYN00101,74,Male,32.9,166,149,72,High,No,No,0,60+,30+,Higher systolic (140+)
+SYN00102,31,Male,29.5,87,137,98,Low,Yes,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00103,72,Male,20.2,112,142,69,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00104,18,Female,30.9,112,136,82,High,Yes,No,0,18-29,30+,Elevated systolic (130-139)
+SYN00105,72,Female,21.9,123,123,95,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00106,71,Female,34.8,100,107,95,Moderate,Yes,No,0,60+,30+,Below 130
+SYN00107,71,Female,32.8,121,123,76,Low,No,No,0,60+,30+,Below 130
+SYN00108,63,Female,29.0,107,108,88,High,No,Yes,0,60+,25-29.9,Below 130
+SYN00109,50,Female,28.3,68,135,86,Low,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00110,65,Male,26.4,112,141,75,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00111,36,Female,31.0,81,153,88,High,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00112,71,Male,25.6,65,133,103,High,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00113,55,Female,28.7,116,143,87,High,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00114,49,Male,32.0,126,121,88,Moderate,No,No,0,45-59,30+,Below 130
+SYN00115,52,Female,24.6,127,117,89,Low,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00116,56,Male,24.3,128,135,63,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00117,20,Female,21.3,65,119,87,Low,Yes,Yes,0,18-29,18.5-24.9,Below 130
+SYN00118,27,Female,22.0,74,131,69,High,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00119,34,Female,18.0,167,107,74,Moderate,No,No,0,30-44,Below 18.5,Below 130
+SYN00120,25,Male,31.3,83,110,107,Moderate,Yes,Yes,0,18-29,30+,Below 130
+SYN00121,47,Female,36.9,129,137,78,Low,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00122,63,Male,34.9,93,142,72,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN00123,62,Male,19.0,114,108,95,High,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00124,50,Female,31.3,94,138,70,Moderate,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00125,76,Female,34.9,128,116,76,Low,No,No,0,60+,30+,Below 130
+SYN00126,56,Female,25.1,116,126,96,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00127,23,Female,28.0,99,152,82,Moderate,Yes,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00128,70,Female,17.1,83,141,62,Low,No,No,0,60+,Below 18.5,Higher systolic (140+)
+SYN00129,57,Female,28.9,119,140,88,High,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00130,61,Male,22.0,78,160,76,Moderate,No,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00131,56,Female,28.5,124,113,99,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00132,55,Female,19.4,186,108,74,Moderate,Yes,No,1,45-59,18.5-24.9,Below 130
+SYN00133,24,Male,30.3,150,113,94,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN00134,56,Male,32.8,132,121,102,Low,No,Yes,0,45-59,30+,Below 130
+SYN00135,72,Female,23.4,110,85,71,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00136,38,Female,21.6,65,122,79,Low,Yes,No,0,30-44,18.5-24.9,Below 130
+SYN00137,58,Female,16.3,75,116,86,Moderate,No,Yes,0,45-59,Below 18.5,Below 130
+SYN00138,20,Male,26.1,148,140,71,High,Yes,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN00139,41,Male,24.5,90,132,84,High,No,Yes,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00140,47,Female,19.4,92,115,78,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00141,84,Female,29.9,107,137,78,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00142,32,Female,25.2,82,139,82,Low,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00143,36,Male,21.9,78,112,82,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN00144,45,Female,24.6,111,117,83,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00145,85,Female,33.1,87,86,74,Moderate,No,Yes,0,60+,30+,Below 130
+SYN00146,76,Female,30.6,91,106,74,Low,No,No,0,60+,30+,Below 130
+SYN00147,20,Female,26.8,90,113,80,High,No,Yes,0,18-29,25-29.9,Below 130
+SYN00148,33,Male,30.7,127,127,80,High,No,No,0,30-44,30+,Below 130
+SYN00149,73,Female,21.5,106,109,76,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00150,21,Female,27.7,107,117,85,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00151,76,Male,28.3,129,104,59,Low,No,No,0,60+,25-29.9,Below 130
+SYN00152,37,Male,25.1,108,129,72,Moderate,Yes,No,0,30-44,25-29.9,Below 130
+SYN00153,80,Female,29.8,104,134,78,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00154,37,Female,23.4,125,133,71,Low,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00155,47,Male,30.2,131,126,101,Moderate,No,No,0,45-59,30+,Below 130
+SYN00156,63,Female,30.4,108,98,81,Moderate,Yes,Yes,0,60+,30+,Below 130
+SYN00157,26,Male,16.0,114,115,83,Moderate,No,No,0,18-29,Below 18.5,Below 130
+SYN00158,55,Male,33.7,90,119,75,Moderate,No,No,0,45-59,30+,Below 130
+SYN00159,52,Male,16.0,88,119,81,Low,No,No,0,45-59,Below 18.5,Below 130
+SYN00160,71,Female,24.3,134,127,66,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00161,85,Male,32.8,124,152,79,Moderate,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN00162,63,Male,25.9,125,141,70,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00163,45,Female,19.9,120,108,78,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00164,45,Male,21.8,113,138,50,Moderate,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00165,46,Male,32.8,131,138,67,Moderate,Yes,Yes,0,45-59,30+,Elevated systolic (130-139)
+SYN00166,73,Male,17.5,138,111,99,Moderate,Yes,Yes,0,60+,Below 18.5,Below 130
+SYN00167,39,Female,33.4,138,141,91,High,Yes,No,0,30-44,30+,Higher systolic (140+)
+SYN00168,29,Female,27.2,109,123,97,Moderate,Yes,No,0,18-29,25-29.9,Below 130
+SYN00169,40,Male,21.3,151,101,98,Moderate,Yes,No,0,30-44,18.5-24.9,Below 130
+SYN00170,19,Female,24.5,118,134,89,Moderate,No,Yes,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00171,25,Male,22.2,130,130,76,Low,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00172,24,Male,32.0,120,122,69,Low,No,No,0,18-29,30+,Below 130
+SYN00173,70,Male,31.3,119,125,95,Low,No,No,0,60+,30+,Below 130
+SYN00174,67,Female,18.6,91,113,82,High,No,No,0,60+,18.5-24.9,Below 130
+SYN00175,65,Male,25.4,132,137,111,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00176,49,Female,23.0,192,125,77,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00177,66,Male,34.2,102,129,105,Moderate,No,No,0,60+,30+,Below 130
+SYN00178,28,Female,20.5,114,132,79,Moderate,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00179,79,Female,35.8,100,105,97,High,No,No,0,60+,30+,Below 130
+SYN00180,52,Male,27.3,98,110,101,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00181,81,Male,21.5,155,86,69,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00182,28,Male,24.0,93,136,75,Moderate,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00183,51,Female,23.3,99,104,69,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00184,65,Male,20.9,68,128,66,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00185,51,Male,28.0,91,133,89,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00186,48,Male,21.1,65,137,79,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00187,29,Male,16.2,130,104,82,Low,No,No,0,18-29,Below 18.5,Below 130
+SYN00188,43,Female,25.5,190,125,88,High,Yes,No,0,30-44,25-29.9,Below 130
+SYN00189,34,Female,18.1,102,156,59,Moderate,Yes,No,0,30-44,Below 18.5,Higher systolic (140+)
+SYN00190,38,Male,23.6,65,157,96,Moderate,No,Yes,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN00191,64,Male,22.8,137,144,77,Low,No,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00192,60,Female,23.0,92,132,87,Low,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00193,59,Female,37.9,148,108,88,Moderate,No,No,0,45-59,30+,Below 130
+SYN00194,42,Male,27.8,104,139,97,Moderate,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00195,83,Male,28.8,94,123,80,Moderate,Yes,Yes,0,60+,25-29.9,Below 130
+SYN00196,23,Female,18.3,107,136,56,Moderate,Yes,No,0,18-29,Below 18.5,Elevated systolic (130-139)
+SYN00197,41,Male,24.1,133,115,82,Low,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN00198,26,Male,28.6,106,123,83,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00199,41,Female,22.2,98,129,69,High,Yes,No,0,30-44,18.5-24.9,Below 130
+SYN00200,83,Female,32.2,106,130,83,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00201,42,Male,21.2,76,135,77,Moderate,Yes,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00202,79,Female,26.0,123,116,65,High,No,No,0,60+,25-29.9,Below 130
+SYN00203,51,Female,24.5,65,102,89,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00204,65,Female,28.4,100,155,74,Moderate,Yes,Yes,0,60+,25-29.9,Higher systolic (140+)
+SYN00205,49,Male,24.2,133,171,76,High,Yes,Yes,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00206,36,Female,26.1,120,134,75,Moderate,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00207,69,Female,26.3,129,102,96,Low,No,No,0,60+,25-29.9,Below 130
+SYN00208,83,Female,23.7,110,112,81,High,No,No,0,60+,18.5-24.9,Below 130
+SYN00209,35,Male,30.0,145,135,82,Low,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00210,70,Male,28.7,138,150,76,Low,Yes,No,1,60+,25-29.9,Higher systolic (140+)
+SYN00211,35,Female,27.0,124,104,87,Low,No,Yes,0,30-44,25-29.9,Below 130
+SYN00212,66,Female,25.3,138,124,97,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00213,71,Female,31.6,133,130,89,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00214,48,Male,26.3,100,142,89,Moderate,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00215,68,Male,25.9,74,120,88,High,Yes,No,0,60+,25-29.9,Below 130
+SYN00216,36,Female,28.0,124,98,64,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00217,23,Female,36.3,127,137,70,Moderate,No,Yes,0,18-29,30+,Elevated systolic (130-139)
+SYN00218,24,Male,20.5,143,146,79,High,Yes,Yes,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00219,48,Male,31.5,86,125,72,High,No,No,0,45-59,30+,Below 130
+SYN00220,79,Female,17.7,87,133,68,Low,No,No,0,60+,Below 18.5,Elevated systolic (130-139)
+SYN00221,26,Female,28.6,125,117,59,Low,No,No,0,18-29,25-29.9,Below 130
+SYN00222,48,Male,35.7,110,111,65,Moderate,No,No,0,45-59,30+,Below 130
+SYN00223,65,Male,30.0,65,144,78,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00224,31,Male,28.4,123,133,80,Moderate,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00225,67,Female,24.6,65,135,71,Low,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00226,38,Female,27.7,86,153,82,Moderate,No,Yes,0,30-44,25-29.9,Higher systolic (140+)
+SYN00227,72,Male,26.2,150,107,76,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00228,57,Male,23.4,163,116,94,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00229,55,Male,26.0,78,129,79,High,No,No,0,45-59,25-29.9,Below 130
+SYN00230,30,Female,28.5,103,116,89,Moderate,No,Yes,0,30-44,25-29.9,Below 130
+SYN00231,49,Male,23.5,113,140,83,Moderate,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00232,76,Female,23.3,162,123,64,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00233,19,Female,20.4,98,108,80,Moderate,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN00234,69,Male,29.5,99,127,66,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN00235,51,Male,30.3,155,129,80,Moderate,No,No,0,45-59,30+,Below 130
+SYN00236,66,Male,28.7,102,143,72,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00237,63,Male,32.5,132,133,86,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00238,47,Female,28.0,71,134,65,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00239,38,Male,29.5,107,132,81,Low,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00240,60,Female,29.1,66,123,88,Moderate,Yes,Yes,0,60+,25-29.9,Below 130
+SYN00241,27,Female,27.0,82,113,92,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00242,57,Male,24.7,135,131,72,Low,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00243,24,Male,39.0,111,120,81,Moderate,No,No,0,18-29,30+,Below 130
+SYN00244,62,Male,25.1,103,156,83,Low,No,Yes,0,60+,25-29.9,Higher systolic (140+)
+SYN00245,60,Female,24.0,91,150,100,High,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00246,23,Male,29.8,106,137,63,High,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00247,69,Female,28.8,120,133,70,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00248,46,Male,20.2,140,124,115,Moderate,Yes,Yes,0,45-59,18.5-24.9,Below 130
+SYN00249,71,Male,33.3,65,103,78,Moderate,No,No,0,60+,30+,Below 130
+SYN00250,20,Male,27.0,89,122,58,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00251,30,Female,21.7,116,128,74,High,No,No,0,30-44,18.5-24.9,Below 130
+SYN00252,51,Female,33.7,109,130,50,Low,No,Yes,0,45-59,30+,Elevated systolic (130-139)
+SYN00253,30,Female,30.8,123,134,84,Low,No,No,0,30-44,30+,Elevated systolic (130-139)
+SYN00254,40,Male,20.9,119,143,91,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN00255,62,Male,36.7,103,114,70,Low,No,No,0,60+,30+,Below 130
+SYN00256,27,Female,30.9,97,114,75,Moderate,No,No,0,18-29,30+,Below 130
+SYN00257,64,Male,27.4,105,152,92,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00258,25,Male,35.8,144,140,60,Low,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00259,29,Female,28.3,92,119,65,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00260,57,Female,27.4,110,124,78,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00261,71,Male,24.1,117,124,72,High,No,No,0,60+,18.5-24.9,Below 130
+SYN00262,29,Male,30.5,156,127,77,Moderate,No,No,0,18-29,30+,Below 130
+SYN00263,38,Female,30.0,104,135,66,Low,Yes,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00264,80,Male,27.6,139,172,84,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00265,85,Male,23.4,146,129,79,Moderate,Yes,No,0,60+,18.5-24.9,Below 130
+SYN00266,57,Male,28.2,110,138,88,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00267,48,Male,27.1,106,96,83,Moderate,No,Yes,0,45-59,25-29.9,Below 130
+SYN00268,41,Male,20.6,103,117,83,Low,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN00269,59,Female,19.8,105,148,64,Moderate,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00270,58,Female,30.4,136,133,87,Moderate,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00271,38,Female,16.0,118,85,77,Low,No,Yes,0,30-44,Below 18.5,Below 130
+SYN00272,19,Male,28.6,119,138,79,Moderate,Yes,Yes,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00273,28,Female,25.0,80,161,94,High,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00274,83,Female,34.3,85,90,72,Moderate,No,No,0,60+,30+,Below 130
+SYN00275,46,Male,24.9,172,153,97,Low,No,Yes,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00276,50,Female,30.9,107,85,98,Moderate,Yes,Yes,0,45-59,30+,Below 130
+SYN00277,49,Female,25.4,90,143,90,Low,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00278,71,Female,28.1,152,126,69,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00279,22,Female,31.3,120,85,55,Moderate,No,No,0,18-29,30+,Below 130
+SYN00280,23,Female,25.1,128,134,94,Low,No,Yes,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00281,36,Male,32.7,108,147,82,Low,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00282,51,Female,22.3,103,133,72,High,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00283,63,Female,29.0,107,137,95,Low,Yes,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00284,51,Male,32.3,73,119,71,High,No,No,0,45-59,30+,Below 130
+SYN00285,47,Female,30.9,110,92,76,Moderate,No,No,0,45-59,30+,Below 130
+SYN00286,81,Male,37.5,120,138,87,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00287,28,Male,23.5,164,157,68,Low,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00288,56,Male,20.3,114,146,80,Low,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00289,54,Female,22.3,65,90,94,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00290,50,Female,30.9,109,99,84,Moderate,No,No,0,45-59,30+,Below 130
+SYN00291,72,Male,30.1,189,111,96,High,No,No,0,60+,30+,Below 130
+SYN00292,36,Female,28.0,136,97,95,High,No,No,0,30-44,25-29.9,Below 130
+SYN00293,82,Male,21.7,89,127,81,Low,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN00294,40,Female,31.5,129,133,53,Low,No,No,0,30-44,30+,Elevated systolic (130-139)
+SYN00295,55,Female,21.1,91,100,68,Low,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00296,53,Male,33.5,74,140,90,High,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00297,75,Male,42.4,102,137,62,Low,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00298,47,Male,29.4,115,116,77,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN00299,37,Male,30.5,65,123,85,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN00300,19,Female,24.9,80,91,99,Moderate,No,No,0,18-29,18.5-24.9,Below 130
+SYN00301,42,Male,18.1,112,120,74,Low,No,No,0,30-44,Below 18.5,Below 130
+SYN00302,74,Male,24.4,101,126,73,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00303,18,Female,21.8,123,129,80,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN00304,78,Female,20.0,78,133,85,Low,Yes,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00305,54,Male,36.5,132,130,79,Low,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00306,27,Female,28.9,79,121,94,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00307,38,Male,29.5,158,131,71,High,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00308,55,Female,25.9,65,144,82,Moderate,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00309,39,Female,26.6,81,124,86,Moderate,No,Yes,0,30-44,25-29.9,Below 130
+SYN00310,25,Female,32.5,124,132,76,Low,No,Yes,0,18-29,30+,Elevated systolic (130-139)
+SYN00311,63,Female,27.3,159,123,91,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN00312,63,Male,30.3,121,114,83,High,No,No,0,60+,30+,Below 130
+SYN00313,26,Male,26.5,128,135,90,Moderate,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00314,37,Male,25.7,112,116,83,High,No,No,0,30-44,25-29.9,Below 130
+SYN00315,34,Male,20.2,83,133,86,Moderate,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00316,62,Female,17.2,98,127,73,Moderate,Yes,No,0,60+,Below 18.5,Below 130
+SYN00317,67,Male,26.1,78,121,73,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN00318,67,Male,27.8,76,120,96,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00319,81,Male,20.8,123,117,89,Moderate,Yes,No,0,60+,18.5-24.9,Below 130
+SYN00320,70,Male,27.3,81,96,69,High,No,Yes,0,60+,25-29.9,Below 130
+SYN00321,39,Male,27.8,121,133,83,High,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00322,25,Male,16.3,76,130,53,Moderate,Yes,No,0,18-29,Below 18.5,Elevated systolic (130-139)
+SYN00323,59,Male,22.7,120,141,74,High,No,Yes,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00324,80,Male,29.6,98,116,93,High,No,No,0,60+,25-29.9,Below 130
+SYN00325,84,Male,29.5,151,160,79,Moderate,No,Yes,1,60+,25-29.9,Higher systolic (140+)
+SYN00326,33,Female,21.5,121,119,82,Low,No,No,0,30-44,18.5-24.9,Below 130
+SYN00327,34,Female,28.3,147,110,50,Low,Yes,No,0,30-44,25-29.9,Below 130
+SYN00328,20,Male,32.8,91,108,76,Low,No,No,0,18-29,30+,Below 130
+SYN00329,27,Female,31.5,114,95,85,Low,Yes,No,0,18-29,30+,Below 130
+SYN00330,55,Female,27.0,85,154,87,High,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00331,55,Male,25.1,100,151,93,Low,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00332,43,Male,24.2,105,137,78,Moderate,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00333,39,Male,29.9,92,110,79,Moderate,Yes,No,0,30-44,25-29.9,Below 130
+SYN00334,74,Female,28.5,78,159,65,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00335,49,Female,30.8,72,120,79,Low,Yes,Yes,0,45-59,30+,Below 130
+SYN00336,72,Male,28.2,65,121,66,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00337,83,Male,31.8,82,152,59,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN00338,39,Female,28.0,130,138,68,Moderate,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00339,31,Male,31.6,67,166,99,Low,Yes,No,0,30-44,30+,Higher systolic (140+)
+SYN00340,82,Female,32.0,74,130,78,Moderate,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN00341,61,Male,23.3,162,119,84,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00342,37,Male,18.1,94,115,75,Moderate,No,No,0,30-44,Below 18.5,Below 130
+SYN00343,60,Male,35.5,121,93,60,Moderate,No,No,0,60+,30+,Below 130
+SYN00344,53,Male,28.8,130,121,92,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00345,79,Female,18.6,131,147,55,High,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00346,35,Female,23.8,69,137,74,Low,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00347,85,Female,31.5,106,126,80,High,No,Yes,0,60+,30+,Below 130
+SYN00348,81,Male,26.0,67,108,84,High,No,No,0,60+,25-29.9,Below 130
+SYN00349,30,Male,24.8,180,130,72,Moderate,No,Yes,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00350,29,Male,34.8,67,144,59,Low,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00351,54,Female,22.1,83,134,71,Low,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00352,21,Female,23.3,83,129,72,High,No,No,0,18-29,18.5-24.9,Below 130
+SYN00353,38,Male,28.6,70,112,72,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00354,47,Male,29.5,150,142,93,Low,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00355,83,Male,30.1,180,85,66,Moderate,Yes,Yes,0,60+,30+,Below 130
+SYN00356,85,Female,32.2,99,133,85,Low,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN00357,28,Female,28.5,75,172,83,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00358,78,Male,30.0,65,99,93,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00359,24,Male,26.2,105,122,79,Low,No,No,0,18-29,25-29.9,Below 130
+SYN00360,68,Female,27.8,103,126,90,High,Yes,No,0,60+,25-29.9,Below 130
+SYN00361,75,Male,28.1,94,118,79,Low,Yes,No,0,60+,25-29.9,Below 130
+SYN00362,78,Female,28.6,118,145,86,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00363,33,Female,31.5,123,135,63,Moderate,Yes,Yes,0,30-44,30+,Elevated systolic (130-139)
+SYN00364,78,Male,30.4,121,129,50,High,No,No,0,60+,30+,Below 130
+SYN00365,25,Male,27.7,103,140,86,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00366,53,Male,23.3,81,126,86,High,No,No,0,45-59,18.5-24.9,Below 130
+SYN00367,49,Female,27.9,131,183,87,Moderate,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00368,39,Male,27.4,112,129,75,High,No,No,0,30-44,25-29.9,Below 130
+SYN00369,19,Male,28.5,137,130,99,Low,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00370,70,Male,39.0,134,95,75,Moderate,No,No,0,60+,30+,Below 130
+SYN00371,40,Female,24.8,72,116,86,Low,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN00372,62,Male,29.7,72,147,88,High,No,Yes,0,60+,25-29.9,Higher systolic (140+)
+SYN00373,45,Male,33.1,91,102,102,High,No,No,0,45-59,30+,Below 130
+SYN00374,43,Male,28.0,82,87,77,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00375,78,Female,39.7,133,127,73,Moderate,No,Yes,0,60+,30+,Below 130
+SYN00376,24,Male,25.5,122,151,63,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00377,68,Female,29.2,143,127,100,Low,No,No,0,60+,25-29.9,Below 130
+SYN00378,68,Female,23.3,123,120,86,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00379,43,Male,25.7,118,93,86,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00380,35,Female,28.8,146,134,118,Moderate,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00381,18,Male,31.9,125,138,85,Low,Yes,No,0,18-29,30+,Elevated systolic (130-139)
+SYN00382,81,Female,29.2,114,94,65,High,No,Yes,0,60+,25-29.9,Below 130
+SYN00383,82,Male,34.0,153,146,79,Low,No,Yes,1,60+,30+,Higher systolic (140+)
+SYN00384,34,Male,27.0,115,140,69,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00385,20,Male,25.8,103,146,76,Low,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00386,26,Female,41.6,89,137,76,Low,No,Yes,0,18-29,30+,Elevated systolic (130-139)
+SYN00387,22,Female,29.6,132,138,74,Low,No,Yes,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00388,74,Female,23.8,147,135,64,Moderate,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00389,78,Female,23.9,111,142,100,Moderate,Yes,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00390,28,Male,22.6,149,93,85,Moderate,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN00391,68,Female,32.4,65,99,78,Moderate,No,No,0,60+,30+,Below 130
+SYN00392,30,Female,25.6,110,113,90,Moderate,Yes,No,0,30-44,25-29.9,Below 130
+SYN00393,42,Female,28.2,111,124,87,Low,No,No,0,30-44,25-29.9,Below 130
+SYN00394,58,Female,27.2,92,133,84,Low,Yes,Yes,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00395,66,Male,31.3,179,132,89,Moderate,No,No,1,60+,30+,Elevated systolic (130-139)
+SYN00396,77,Male,23.1,110,146,83,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00397,21,Female,21.9,101,147,89,Moderate,Yes,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00398,31,Male,28.7,113,110,90,Low,No,No,0,30-44,25-29.9,Below 130
+SYN00399,37,Male,30.6,65,130,83,High,Yes,No,0,30-44,30+,Elevated systolic (130-139)
+SYN00400,39,Female,29.2,91,111,78,Low,No,No,0,30-44,25-29.9,Below 130
+SYN00401,85,Female,23.3,140,123,99,Moderate,Yes,No,1,60+,18.5-24.9,Below 130
+SYN00402,70,Female,31.0,94,132,75,Low,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN00403,39,Female,23.6,89,85,86,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN00404,84,Female,24.8,149,169,86,Moderate,No,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00405,51,Female,22.6,150,136,74,Moderate,Yes,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00406,52,Male,34.3,126,115,71,Low,No,No,0,45-59,30+,Below 130
+SYN00407,47,Female,30.8,99,161,77,Moderate,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00408,27,Male,30.6,105,120,75,Low,Yes,No,0,18-29,30+,Below 130
+SYN00409,81,Female,34.0,89,128,64,Moderate,No,No,0,60+,30+,Below 130
+SYN00410,18,Female,42.1,84,117,73,Low,No,No,0,18-29,30+,Below 130
+SYN00411,29,Male,18.6,83,156,84,Low,No,Yes,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00412,33,Male,23.7,95,124,96,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN00413,36,Male,24.3,83,129,88,Low,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN00414,26,Female,23.1,68,148,50,Low,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00415,19,Female,21.9,118,137,89,High,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00416,64,Female,25.9,119,125,74,High,No,No,0,60+,25-29.9,Below 130
+SYN00417,83,Female,21.2,160,146,86,High,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00418,26,Male,29.2,93,172,81,Low,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00419,38,Female,27.8,120,132,79,Moderate,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00420,52,Female,30.0,121,128,80,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00421,81,Male,30.1,105,129,81,Low,No,Yes,0,60+,30+,Below 130
+SYN00422,65,Female,30.6,133,150,97,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN00423,70,Female,25.6,134,115,81,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN00424,57,Female,38.5,121,121,94,High,No,No,0,45-59,30+,Below 130
+SYN00425,46,Female,28.7,105,98,92,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00426,31,Male,17.8,102,105,89,Moderate,Yes,No,0,30-44,Below 18.5,Below 130
+SYN00427,76,Male,22.3,74,117,60,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00428,72,Male,18.4,89,125,94,Low,Yes,Yes,0,60+,Below 18.5,Below 130
+SYN00429,19,Female,27.6,95,158,76,Low,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN00430,66,Male,26.9,81,136,90,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00431,23,Male,25.1,124,110,69,Moderate,Yes,No,0,18-29,25-29.9,Below 130
+SYN00432,68,Female,38.0,146,113,67,Moderate,Yes,Yes,0,60+,30+,Below 130
+SYN00433,74,Male,30.4,87,151,105,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN00434,26,Female,31.3,120,146,70,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00435,47,Male,22.7,83,127,95,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00436,26,Male,22.3,103,118,82,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN00437,56,Female,27.7,93,146,76,High,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00438,81,Female,28.4,129,108,80,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00439,23,Female,17.8,93,133,65,Moderate,No,Yes,0,18-29,Below 18.5,Elevated systolic (130-139)
+SYN00440,45,Male,26.6,140,167,81,High,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00441,84,Female,27.6,105,130,68,Moderate,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00442,38,Male,26.4,94,112,76,High,No,Yes,0,30-44,25-29.9,Below 130
+SYN00443,26,Female,23.3,77,133,92,Moderate,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00444,51,Female,24.7,119,118,84,Moderate,Yes,No,0,45-59,18.5-24.9,Below 130
+SYN00445,52,Male,26.6,137,101,63,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00446,63,Male,28.0,120,139,91,Low,Yes,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00447,39,Male,30.6,175,146,81,Moderate,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00448,82,Female,33.1,152,120,74,Low,No,Yes,0,60+,30+,Below 130
+SYN00449,53,Female,26.0,103,119,90,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00450,37,Female,25.1,103,109,79,Moderate,Yes,No,0,30-44,25-29.9,Below 130
+SYN00451,83,Male,29.8,125,123,67,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00452,80,Male,30.7,89,116,103,Low,No,No,0,60+,30+,Below 130
+SYN00453,51,Female,25.2,145,108,81,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00454,19,Male,31.6,122,160,80,High,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00455,58,Female,32.6,119,134,76,Moderate,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00456,55,Male,34.2,131,136,95,Moderate,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00457,28,Male,36.7,160,142,75,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00458,61,Male,23.0,117,140,62,Low,Yes,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00459,75,Female,27.6,109,119,73,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00460,25,Male,27.6,154,131,97,High,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00461,67,Female,27.0,139,121,91,Moderate,Yes,Yes,0,60+,25-29.9,Below 130
+SYN00462,27,Male,24.1,103,134,78,Moderate,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00463,68,Female,19.8,112,132,97,High,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00464,46,Male,28.0,117,119,90,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00465,18,Female,23.5,122,102,78,Low,Yes,No,0,18-29,18.5-24.9,Below 130
+SYN00466,83,Female,27.9,74,129,79,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN00467,29,Male,23.4,69,122,85,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN00468,58,Male,21.8,87,92,71,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00469,30,Female,28.7,85,135,81,High,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00470,81,Male,28.3,94,143,85,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00471,68,Female,30.5,130,172,61,Low,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN00472,72,Female,38.9,107,119,79,Moderate,No,No,0,60+,30+,Below 130
+SYN00473,47,Female,28.9,117,116,77,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00474,49,Female,30.0,78,106,93,High,No,Yes,0,45-59,25-29.9,Below 130
+SYN00475,61,Female,21.9,99,130,59,Low,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00476,71,Female,20.8,128,130,76,High,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00477,75,Female,35.7,129,111,75,Moderate,No,Yes,1,60+,30+,Below 130
+SYN00478,19,Female,22.7,92,123,93,Moderate,Yes,Yes,0,18-29,18.5-24.9,Below 130
+SYN00479,63,Female,22.1,117,90,80,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00480,25,Male,27.3,174,143,103,Low,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN00481,37,Male,27.0,112,112,89,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00482,74,Female,22.8,93,125,76,High,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN00483,35,Female,25.9,107,100,84,High,Yes,No,0,30-44,25-29.9,Below 130
+SYN00484,72,Male,33.9,115,116,77,Low,No,No,0,60+,30+,Below 130
+SYN00485,49,Male,23.3,108,121,91,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00486,33,Male,20.3,111,126,65,High,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN00487,40,Male,32.4,72,135,71,High,No,No,0,30-44,30+,Elevated systolic (130-139)
+SYN00488,54,Male,30.1,85,152,86,Moderate,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00489,70,Male,24.3,108,139,96,Low,No,Yes,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00490,59,Female,19.3,107,143,55,High,Yes,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00491,81,Female,23.6,96,152,97,Moderate,No,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00492,77,Female,27.2,107,136,79,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00493,69,Female,33.6,114,125,58,Moderate,No,No,1,60+,30+,Below 130
+SYN00494,59,Male,22.1,137,144,50,Low,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00495,37,Male,27.1,109,145,63,High,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00496,46,Male,31.0,123,138,81,Low,Yes,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00497,26,Female,16.0,97,100,80,Moderate,No,No,0,18-29,Below 18.5,Below 130
+SYN00498,43,Female,32.9,128,111,89,High,No,No,0,30-44,30+,Below 130
+SYN00499,81,Female,21.4,123,121,74,High,No,No,0,60+,18.5-24.9,Below 130
+SYN00500,46,Male,29.2,136,140,68,High,Yes,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00501,25,Female,28.8,132,126,76,High,No,Yes,0,18-29,25-29.9,Below 130
+SYN00502,62,Female,33.1,128,146,81,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN00503,83,Male,30.4,109,150,84,High,No,No,0,60+,30+,Higher systolic (140+)
+SYN00504,76,Male,16.0,119,148,72,High,No,Yes,0,60+,Below 18.5,Higher systolic (140+)
+SYN00505,36,Male,23.4,142,148,92,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN00506,48,Female,28.2,94,107,74,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00507,54,Female,26.5,94,135,71,Low,No,Yes,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00508,34,Female,30.0,117,115,74,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00509,36,Female,31.6,124,96,94,Moderate,Yes,Yes,0,30-44,30+,Below 130
+SYN00510,34,Male,30.7,89,121,79,Moderate,Yes,No,0,30-44,30+,Below 130
+SYN00511,85,Female,26.4,110,150,73,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00512,68,Female,17.9,109,134,92,Moderate,No,No,0,60+,Below 18.5,Elevated systolic (130-139)
+SYN00513,75,Male,25.1,65,162,107,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00514,73,Female,29.7,106,129,84,High,No,Yes,0,60+,25-29.9,Below 130
+SYN00515,83,Female,21.8,108,170,96,Low,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00516,25,Female,30.8,108,129,93,Low,No,Yes,0,18-29,30+,Below 130
+SYN00517,77,Female,32.2,152,126,74,Low,No,No,0,60+,30+,Below 130
+SYN00518,22,Female,28.2,78,103,81,High,Yes,Yes,0,18-29,25-29.9,Below 130
+SYN00519,50,Male,16.0,89,146,66,High,Yes,Yes,0,45-59,Below 18.5,Higher systolic (140+)
+SYN00520,58,Male,20.9,65,117,79,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00521,42,Female,37.3,99,114,73,Low,No,Yes,0,30-44,30+,Below 130
+SYN00522,27,Female,24.7,101,149,76,Moderate,No,Yes,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00523,31,Female,17.2,98,147,72,Low,No,No,0,30-44,Below 18.5,Higher systolic (140+)
+SYN00524,74,Male,33.9,143,146,78,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN00525,39,Male,27.6,136,119,87,Low,No,No,0,30-44,25-29.9,Below 130
+SYN00526,39,Male,33.2,114,125,80,Moderate,No,No,0,30-44,30+,Below 130
+SYN00527,80,Female,28.9,102,125,59,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00528,27,Female,29.9,141,140,72,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00529,80,Female,29.4,111,154,63,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00530,80,Female,31.1,89,133,84,Low,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00531,58,Female,39.3,65,162,87,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00532,29,Male,32.5,100,142,84,Low,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00533,28,Female,19.3,133,122,72,Low,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN00534,37,Male,29.8,176,141,84,High,No,Yes,0,30-44,25-29.9,Higher systolic (140+)
+SYN00535,57,Male,33.4,114,157,75,Low,No,Yes,0,45-59,30+,Higher systolic (140+)
+SYN00536,28,Male,33.8,91,162,67,Low,Yes,No,0,18-29,30+,Higher systolic (140+)
+SYN00537,48,Female,25.3,79,147,90,Low,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00538,25,Male,33.6,127,126,91,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN00539,54,Female,32.3,65,122,92,High,No,No,0,45-59,30+,Below 130
+SYN00540,19,Female,40.9,127,136,74,Moderate,Yes,No,0,18-29,30+,Elevated systolic (130-139)
+SYN00541,66,Female,23.6,135,156,95,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00542,21,Female,24.9,124,134,75,High,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00543,31,Male,25.9,106,134,89,Moderate,Yes,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00544,29,Male,25.0,128,127,75,High,No,No,0,18-29,18.5-24.9,Below 130
+SYN00545,74,Male,22.9,117,120,78,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00546,21,Female,16.0,90,123,52,Low,No,No,0,18-29,Below 18.5,Below 130
+SYN00547,47,Female,25.2,164,128,77,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00548,58,Male,29.4,102,157,82,Low,Yes,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00549,53,Female,24.9,134,122,76,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00550,64,Male,37.6,65,127,102,High,No,Yes,0,60+,30+,Below 130
+SYN00551,72,Male,27.6,148,110,67,Low,No,No,0,60+,25-29.9,Below 130
+SYN00552,44,Male,34.2,153,139,74,Moderate,No,No,0,30-44,30+,Elevated systolic (130-139)
+SYN00553,74,Male,28.9,113,151,70,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00554,39,Female,31.8,128,155,74,Moderate,Yes,Yes,0,30-44,30+,Higher systolic (140+)
+SYN00555,84,Female,29.0,128,130,93,Moderate,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00556,52,Female,34.6,94,136,99,Moderate,Yes,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00557,68,Female,27.8,127,123,73,High,Yes,No,0,60+,25-29.9,Below 130
+SYN00558,77,Female,30.1,89,136,72,Low,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN00559,71,Male,29.4,95,132,67,Low,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00560,75,Female,26.0,144,127,97,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00561,54,Male,29.6,139,128,94,High,No,No,0,45-59,25-29.9,Below 130
+SYN00562,20,Male,39.1,92,134,80,Low,No,No,0,18-29,30+,Elevated systolic (130-139)
+SYN00563,51,Male,26.1,91,121,64,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00564,30,Female,29.7,94,122,65,High,No,No,0,30-44,25-29.9,Below 130
+SYN00565,78,Male,34.0,133,157,83,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN00566,34,Female,33.4,84,175,88,Low,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00567,33,Female,27.6,122,104,56,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00568,34,Female,16.0,133,103,77,Low,No,No,0,30-44,Below 18.5,Below 130
+SYN00569,61,Female,30.2,110,109,100,Low,No,Yes,0,60+,30+,Below 130
+SYN00570,56,Female,16.0,140,124,78,Moderate,Yes,Yes,0,45-59,Below 18.5,Below 130
+SYN00571,82,Female,35.1,103,142,99,Moderate,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN00572,46,Male,28.4,106,137,89,Moderate,Yes,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00573,37,Female,32.7,85,129,68,Moderate,No,No,0,30-44,30+,Below 130
+SYN00574,21,Female,22.8,140,136,77,Moderate,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00575,18,Male,19.4,91,114,79,Moderate,Yes,No,0,18-29,18.5-24.9,Below 130
+SYN00576,43,Male,28.9,122,122,70,High,No,No,0,30-44,25-29.9,Below 130
+SYN00577,80,Male,27.3,110,126,69,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN00578,53,Female,24.9,83,97,99,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00579,78,Male,27.9,95,105,69,High,No,Yes,0,60+,25-29.9,Below 130
+SYN00580,24,Male,41.9,151,106,94,High,No,No,0,18-29,30+,Below 130
+SYN00581,24,Female,31.8,118,140,76,Low,No,Yes,0,18-29,30+,Higher systolic (140+)
+SYN00582,74,Female,33.0,84,130,81,High,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN00583,25,Male,31.9,121,137,88,High,Yes,Yes,1,18-29,30+,Elevated systolic (130-139)
+SYN00584,21,Female,35.2,108,93,74,Low,No,Yes,0,18-29,30+,Below 130
+SYN00585,45,Female,26.5,209,99,88,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN00586,80,Male,16.8,120,138,56,Moderate,No,Yes,0,60+,Below 18.5,Elevated systolic (130-139)
+SYN00587,64,Male,26.5,101,85,86,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00588,24,Male,31.7,152,148,51,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00589,74,Male,22.5,65,93,78,Moderate,Yes,No,0,60+,18.5-24.9,Below 130
+SYN00590,75,Male,26.6,115,141,91,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00591,72,Female,23.9,168,110,88,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00592,79,Female,35.3,109,145,65,High,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN00593,34,Male,31.4,65,184,67,Low,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00594,84,Female,30.9,101,85,73,Moderate,No,No,0,60+,30+,Below 130
+SYN00595,39,Female,30.7,153,139,83,Low,No,Yes,0,30-44,30+,Elevated systolic (130-139)
+SYN00596,72,Male,27.3,123,93,57,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00597,57,Male,28.5,89,134,81,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00598,71,Female,21.3,93,122,85,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00599,60,Female,16.1,96,128,78,Moderate,No,No,0,60+,Below 18.5,Below 130
+SYN00600,61,Male,28.3,122,110,87,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00601,59,Female,29.2,149,140,84,Low,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00602,70,Male,33.8,141,100,75,Moderate,Yes,No,0,60+,30+,Below 130
+SYN00603,68,Male,35.7,125,148,58,Moderate,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN00604,27,Male,35.7,75,119,83,Moderate,No,No,0,18-29,30+,Below 130
+SYN00605,74,Female,22.3,75,101,70,Moderate,Yes,No,0,60+,18.5-24.9,Below 130
+SYN00606,54,Male,25.7,127,155,74,Moderate,Yes,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00607,39,Female,30.0,74,125,87,Low,No,Yes,0,30-44,25-29.9,Below 130
+SYN00608,52,Male,40.7,106,160,98,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00609,83,Female,35.2,121,148,81,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN00610,76,Female,33.3,80,112,88,Moderate,No,Yes,0,60+,30+,Below 130
+SYN00611,74,Male,25.5,83,124,64,High,No,Yes,0,60+,25-29.9,Below 130
+SYN00612,49,Female,22.9,109,128,84,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00613,71,Male,31.6,126,153,80,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN00614,44,Male,21.8,142,134,96,Moderate,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00615,64,Female,26.3,129,129,75,Low,No,No,0,60+,25-29.9,Below 130
+SYN00616,61,Female,26.9,114,122,78,Moderate,Yes,No,1,60+,25-29.9,Below 130
+SYN00617,34,Male,35.8,91,125,94,Moderate,Yes,No,0,30-44,30+,Below 130
+SYN00618,36,Female,25.7,82,149,80,Low,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00619,22,Female,16.0,98,126,68,Moderate,No,Yes,0,18-29,Below 18.5,Below 130
+SYN00620,27,Female,30.1,123,119,112,Low,No,No,0,18-29,30+,Below 130
+SYN00621,47,Female,23.9,121,116,68,High,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00622,50,Male,27.7,65,116,80,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN00623,29,Female,27.0,90,101,85,Low,No,Yes,0,18-29,25-29.9,Below 130
+SYN00624,46,Male,26.1,146,112,84,Low,Yes,Yes,0,45-59,25-29.9,Below 130
+SYN00625,59,Female,31.6,114,153,79,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00626,33,Male,19.5,72,122,79,Low,No,No,0,30-44,18.5-24.9,Below 130
+SYN00627,41,Female,24.8,178,139,78,Moderate,No,Yes,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00628,42,Female,31.1,111,85,68,Low,No,No,0,30-44,30+,Below 130
+SYN00629,52,Male,24.3,123,136,107,Low,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00630,42,Female,19.1,123,123,78,Low,No,No,0,30-44,18.5-24.9,Below 130
+SYN00631,68,Female,31.0,102,117,88,Moderate,No,No,0,60+,30+,Below 130
+SYN00632,40,Male,33.3,92,129,77,Low,Yes,No,0,30-44,30+,Below 130
+SYN00633,47,Female,27.3,171,117,77,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00634,43,Female,17.3,140,88,76,Moderate,No,No,0,30-44,Below 18.5,Below 130
+SYN00635,30,Female,31.2,135,143,62,Moderate,Yes,No,0,30-44,30+,Higher systolic (140+)
+SYN00636,64,Male,18.9,128,130,79,Low,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00637,34,Male,29.1,84,120,76,High,No,No,0,30-44,25-29.9,Below 130
+SYN00638,38,Male,22.9,148,109,95,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN00639,71,Male,21.5,88,100,67,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00640,82,Female,25.2,120,130,74,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00641,63,Female,26.5,66,155,70,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00642,80,Female,24.2,65,130,98,Low,No,Yes,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00643,76,Female,30.6,121,101,71,Moderate,No,No,0,60+,30+,Below 130
+SYN00644,50,Female,25.2,89,130,88,Moderate,No,Yes,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00645,70,Male,32.6,65,125,93,Low,No,No,0,60+,30+,Below 130
+SYN00646,40,Male,29.0,127,142,79,High,Yes,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00647,49,Male,23.9,171,137,64,Low,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00648,54,Male,23.0,151,85,65,Low,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00649,83,Male,18.9,105,136,91,Low,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00650,75,Female,29.0,112,108,66,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00651,51,Male,25.7,137,100,86,High,No,No,0,45-59,25-29.9,Below 130
+SYN00652,62,Male,16.0,143,123,82,High,Yes,No,0,60+,Below 18.5,Below 130
+SYN00653,31,Female,24.7,102,133,86,High,No,Yes,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00654,72,Female,22.8,113,96,87,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00655,55,Male,35.7,120,139,70,Moderate,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00656,54,Female,18.6,128,140,69,Moderate,Yes,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00657,70,Male,20.0,108,127,90,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00658,61,Male,33.3,109,110,73,High,No,Yes,0,60+,30+,Below 130
+SYN00659,22,Female,34.6,151,108,50,Moderate,Yes,No,0,18-29,30+,Below 130
+SYN00660,37,Female,23.6,146,144,89,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN00661,30,Female,24.2,125,99,69,Moderate,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN00662,67,Female,30.7,160,145,87,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN00663,20,Female,16.0,101,123,98,Low,No,No,0,18-29,Below 18.5,Below 130
+SYN00664,31,Male,17.8,157,124,81,Moderate,No,No,0,30-44,Below 18.5,Below 130
+SYN00665,58,Female,26.0,127,95,93,Moderate,No,Yes,0,45-59,25-29.9,Below 130
+SYN00666,65,Female,35.6,204,123,83,High,No,Yes,0,60+,30+,Below 130
+SYN00667,52,Female,25.2,79,137,100,Low,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00668,76,Male,28.0,93,102,68,Low,No,No,0,60+,25-29.9,Below 130
+SYN00669,80,Female,33.4,124,135,81,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00670,26,Female,38.5,123,128,89,High,Yes,No,0,18-29,30+,Below 130
+SYN00671,82,Male,24.5,167,114,79,High,Yes,No,0,60+,18.5-24.9,Below 130
+SYN00672,59,Female,27.4,93,141,95,Moderate,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00673,61,Female,37.0,137,86,76,Low,No,No,0,60+,30+,Below 130
+SYN00674,24,Female,19.6,145,132,106,Low,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00675,60,Female,32.8,132,155,106,Moderate,No,Yes,1,60+,30+,Higher systolic (140+)
+SYN00676,67,Female,22.2,85,152,84,Low,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00677,57,Male,28.0,151,133,88,Moderate,No,No,1,45-59,25-29.9,Elevated systolic (130-139)
+SYN00678,23,Female,26.2,146,121,95,High,No,Yes,0,18-29,25-29.9,Below 130
+SYN00679,53,Female,22.5,129,115,67,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00680,81,Female,22.4,118,121,65,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00681,67,Male,28.9,118,136,96,Low,Yes,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00682,27,Male,32.7,110,111,84,Low,No,No,0,18-29,30+,Below 130
+SYN00683,83,Female,26.8,130,140,78,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00684,83,Female,27.9,113,164,81,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00685,29,Female,30.5,88,125,52,Low,No,No,0,18-29,30+,Below 130
+SYN00686,72,Female,22.4,83,102,79,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00687,45,Female,31.3,91,102,72,Low,No,No,0,45-59,30+,Below 130
+SYN00688,58,Female,31.8,118,140,92,Moderate,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00689,48,Male,41.0,111,125,93,Moderate,No,Yes,0,45-59,30+,Below 130
+SYN00690,71,Female,25.5,118,142,88,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00691,85,Female,25.1,126,116,86,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00692,72,Female,31.5,94,141,63,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN00693,81,Male,31.8,153,123,88,Moderate,No,No,1,60+,30+,Below 130
+SYN00694,82,Male,24.7,105,113,89,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00695,24,Female,25.4,100,119,96,High,No,No,0,18-29,25-29.9,Below 130
+SYN00696,35,Female,30.3,126,104,106,Low,No,No,0,30-44,30+,Below 130
+SYN00697,67,Male,23.2,65,162,61,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00698,58,Male,25.4,90,124,76,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00699,21,Female,28.0,139,138,72,Moderate,Yes,Yes,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00700,24,Male,32.7,65,116,83,Low,No,No,0,18-29,30+,Below 130
+SYN00701,53,Male,24.4,143,107,81,High,No,No,0,45-59,18.5-24.9,Below 130
+SYN00702,59,Female,17.9,154,122,78,Low,No,No,0,45-59,Below 18.5,Below 130
+SYN00703,29,Male,17.5,102,146,93,High,No,Yes,0,18-29,Below 18.5,Higher systolic (140+)
+SYN00704,29,Female,21.0,120,117,68,Moderate,No,No,0,18-29,18.5-24.9,Below 130
+SYN00705,26,Female,20.7,143,110,69,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN00706,56,Female,26.7,99,129,69,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00707,18,Female,21.3,136,135,77,Moderate,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN00708,56,Male,23.8,93,156,66,High,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00709,50,Female,23.5,99,132,80,High,Yes,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00710,49,Female,25.2,90,138,79,Low,No,Yes,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00711,64,Female,34.4,122,139,72,Moderate,No,Yes,1,60+,30+,Elevated systolic (130-139)
+SYN00712,53,Male,30.9,144,105,91,Low,No,No,0,45-59,30+,Below 130
+SYN00713,67,Male,27.6,107,109,80,Low,No,No,0,60+,25-29.9,Below 130
+SYN00714,69,Male,25.1,76,106,94,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00715,80,Female,25.2,82,102,79,Low,Yes,No,0,60+,25-29.9,Below 130
+SYN00716,72,Male,29.2,123,140,81,Low,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00717,53,Male,30.5,164,131,74,High,Yes,Yes,0,45-59,30+,Elevated systolic (130-139)
+SYN00718,51,Male,22.8,123,127,81,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00719,34,Female,27.7,101,85,90,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00720,58,Male,16.9,133,163,76,Low,No,No,0,45-59,Below 18.5,Higher systolic (140+)
+SYN00721,27,Female,28.6,105,110,87,High,No,Yes,0,18-29,25-29.9,Below 130
+SYN00722,81,Female,31.5,101,163,71,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN00723,75,Female,26.0,85,100,90,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN00724,26,Female,36.9,151,111,74,Low,No,Yes,0,18-29,30+,Below 130
+SYN00725,71,Female,22.9,65,86,91,High,No,No,0,60+,18.5-24.9,Below 130
+SYN00726,25,Female,28.6,134,133,82,Moderate,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00727,67,Female,27.3,99,106,99,High,Yes,No,0,60+,25-29.9,Below 130
+SYN00728,23,Male,27.0,101,107,67,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00729,51,Female,26.9,159,101,63,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00730,62,Male,28.1,92,140,74,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00731,67,Male,31.9,93,139,64,High,Yes,Yes,1,60+,30+,Elevated systolic (130-139)
+SYN00732,46,Male,34.7,108,159,64,Low,No,Yes,0,45-59,30+,Higher systolic (140+)
+SYN00733,80,Male,27.5,124,114,88,Low,Yes,No,0,60+,25-29.9,Below 130
+SYN00734,70,Female,31.7,100,130,81,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00735,32,Male,23.9,68,103,75,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN00736,63,Male,31.5,88,120,76,Moderate,No,No,0,60+,30+,Below 130
+SYN00737,67,Female,23.5,148,117,74,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00738,40,Female,33.2,114,134,101,Moderate,No,No,0,30-44,30+,Elevated systolic (130-139)
+SYN00739,68,Male,39.0,125,144,72,Moderate,No,Yes,1,60+,30+,Higher systolic (140+)
+SYN00740,79,Female,26.9,105,144,65,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00741,73,Female,16.1,94,111,91,High,No,Yes,0,60+,Below 18.5,Below 130
+SYN00742,69,Male,24.7,159,144,78,Low,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00743,61,Male,33.9,107,125,105,Moderate,No,No,0,60+,30+,Below 130
+SYN00744,36,Female,30.4,100,120,75,High,No,Yes,0,30-44,30+,Below 130
+SYN00745,72,Male,28.8,143,113,91,Low,No,No,0,60+,25-29.9,Below 130
+SYN00746,42,Female,32.7,92,116,94,Low,Yes,No,0,30-44,30+,Below 130
+SYN00747,54,Male,30.0,95,157,75,Low,Yes,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00748,39,Male,33.8,112,132,72,Moderate,No,No,0,30-44,30+,Elevated systolic (130-139)
+SYN00749,39,Female,32.3,112,129,90,Moderate,No,No,0,30-44,30+,Below 130
+SYN00750,28,Female,35.4,119,121,88,Low,No,No,0,18-29,30+,Below 130
+SYN00751,83,Male,29.4,171,170,64,High,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00752,28,Female,32.2,121,149,67,Low,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00753,23,Female,25.9,65,113,51,Moderate,No,Yes,0,18-29,25-29.9,Below 130
+SYN00754,81,Female,24.4,121,121,88,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00755,55,Male,36.4,113,122,78,Low,No,No,0,45-59,30+,Below 130
+SYN00756,47,Female,28.6,113,129,79,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00757,68,Male,31.7,119,113,61,High,No,No,0,60+,30+,Below 130
+SYN00758,44,Male,28.1,111,134,68,Moderate,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00759,26,Female,24.5,111,152,75,Low,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00760,67,Male,27.6,129,102,73,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00761,29,Male,35.0,97,106,82,Moderate,No,No,0,18-29,30+,Below 130
+SYN00762,55,Female,30.4,85,117,88,Low,Yes,Yes,0,45-59,30+,Below 130
+SYN00763,82,Male,18.6,197,118,108,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00764,81,Female,26.4,92,162,81,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00765,42,Female,36.8,115,144,94,Low,No,Yes,0,30-44,30+,Higher systolic (140+)
+SYN00766,71,Female,26.4,70,143,71,High,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00767,59,Male,18.1,115,121,61,Low,Yes,No,0,45-59,Below 18.5,Below 130
+SYN00768,50,Male,37.3,86,121,77,Low,Yes,Yes,0,45-59,30+,Below 130
+SYN00769,27,Female,31.0,100,100,62,Low,Yes,Yes,0,18-29,30+,Below 130
+SYN00770,43,Male,27.1,141,140,81,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00771,62,Male,25.6,125,135,72,Moderate,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00772,85,Male,33.1,128,149,58,High,No,No,0,60+,30+,Higher systolic (140+)
+SYN00773,18,Male,24.7,65,122,102,Low,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN00774,66,Female,33.5,163,123,75,Moderate,Yes,No,0,60+,30+,Below 130
+SYN00775,75,Male,30.3,79,129,61,Moderate,No,No,0,60+,30+,Below 130
+SYN00776,82,Female,28.8,155,142,92,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00777,46,Female,28.3,141,100,72,Low,Yes,Yes,1,45-59,25-29.9,Below 130
+SYN00778,26,Female,26.6,128,139,94,High,No,Yes,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00779,36,Male,32.9,88,126,72,Low,No,No,0,30-44,30+,Below 130
+SYN00780,75,Male,23.0,116,107,75,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00781,77,Female,19.1,99,88,85,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00782,61,Female,30.7,113,124,88,Low,Yes,No,0,60+,30+,Below 130
+SYN00783,26,Female,30.8,105,152,90,High,No,Yes,0,18-29,30+,Higher systolic (140+)
+SYN00784,26,Male,30.0,65,156,80,High,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00785,50,Female,29.6,143,132,87,Moderate,No,Yes,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00786,58,Male,25.8,110,161,90,Moderate,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00787,20,Female,31.6,98,125,83,Moderate,No,No,0,18-29,30+,Below 130
+SYN00788,64,Female,27.3,96,143,79,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00789,55,Male,25.0,122,118,64,Low,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00790,18,Female,25.9,87,117,88,Moderate,No,Yes,0,18-29,25-29.9,Below 130
+SYN00791,24,Female,38.0,65,114,82,Low,No,Yes,0,18-29,30+,Below 130
+SYN00792,48,Female,18.5,123,89,76,Moderate,No,No,0,45-59,Below 18.5,Below 130
+SYN00793,67,Male,30.1,127,149,96,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN00794,74,Female,18.8,106,114,64,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00795,47,Female,26.9,80,112,101,High,No,No,0,45-59,25-29.9,Below 130
+SYN00796,38,Female,25.2,114,105,81,Low,Yes,No,0,30-44,25-29.9,Below 130
+SYN00797,83,Male,16.7,71,122,85,Low,No,Yes,0,60+,Below 18.5,Below 130
+SYN00798,49,Male,29.5,83,158,76,Moderate,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00799,39,Male,25.5,91,164,61,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00800,48,Female,16.6,136,96,79,Low,No,No,0,45-59,Below 18.5,Below 130
+SYN00801,18,Male,31.9,102,120,85,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN00802,38,Female,35.0,99,107,89,Moderate,No,No,0,30-44,30+,Below 130
+SYN00803,53,Male,35.2,167,144,79,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00804,80,Male,29.4,122,131,55,High,No,Yes,1,60+,25-29.9,Elevated systolic (130-139)
+SYN00805,68,Male,27.7,121,115,63,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN00806,71,Male,34.4,102,127,106,Moderate,No,No,0,60+,30+,Below 130
+SYN00807,55,Male,36.2,95,117,68,Low,No,Yes,0,45-59,30+,Below 130
+SYN00808,25,Female,33.4,65,155,98,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00809,44,Male,22.6,139,136,70,High,No,Yes,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00810,85,Male,28.5,125,138,79,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00811,21,Male,29.8,107,85,89,Low,Yes,No,0,18-29,25-29.9,Below 130
+SYN00812,77,Male,18.1,108,125,71,Low,No,No,0,60+,Below 18.5,Below 130
+SYN00813,64,Female,29.9,133,163,100,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00814,37,Male,39.3,68,150,82,High,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00815,70,Female,30.8,95,93,87,Moderate,No,No,0,60+,30+,Below 130
+SYN00816,74,Male,35.2,80,120,78,Moderate,No,No,0,60+,30+,Below 130
+SYN00817,20,Male,28.5,162,104,89,High,No,Yes,0,18-29,25-29.9,Below 130
+SYN00818,25,Female,27.1,137,157,100,High,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00819,63,Male,29.5,65,130,79,High,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN00820,85,Male,23.3,70,112,102,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00821,19,Male,22.5,108,127,74,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN00822,63,Female,34.1,99,85,90,Low,No,No,0,60+,30+,Below 130
+SYN00823,27,Female,34.6,75,106,87,Low,No,No,0,18-29,30+,Below 130
+SYN00824,62,Male,22.3,166,127,68,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN00825,60,Male,32.5,121,141,84,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN00826,24,Male,27.0,125,91,81,Moderate,No,Yes,0,18-29,25-29.9,Below 130
+SYN00827,64,Male,29.3,93,119,71,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00828,78,Female,29.9,132,144,85,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00829,76,Male,32.7,101,100,83,Low,No,Yes,0,60+,30+,Below 130
+SYN00830,19,Female,27.9,104,130,80,Moderate,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00831,34,Male,34.8,129,127,80,Moderate,No,No,0,30-44,30+,Below 130
+SYN00832,34,Male,29.1,66,157,80,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00833,48,Male,30.7,157,122,77,Moderate,No,No,0,45-59,30+,Below 130
+SYN00834,27,Male,23.2,117,123,83,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN00835,76,Female,38.7,148,141,73,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN00836,70,Female,29.9,82,102,113,Low,No,No,0,60+,25-29.9,Below 130
+SYN00837,72,Female,31.2,86,122,64,Low,No,No,0,60+,30+,Below 130
+SYN00838,31,Male,19.1,79,118,74,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN00839,18,Female,23.2,119,123,75,High,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN00840,79,Male,33.9,114,141,105,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN00841,37,Female,29.0,99,136,65,Low,Yes,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00842,62,Female,17.5,84,113,86,Moderate,Yes,Yes,0,60+,Below 18.5,Below 130
+SYN00843,79,Female,32.9,77,128,84,Moderate,No,No,0,60+,30+,Below 130
+SYN00844,20,Female,24.7,111,153,85,Low,Yes,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00845,18,Female,34.8,99,111,96,Low,Yes,Yes,0,18-29,30+,Below 130
+SYN00846,18,Female,27.0,93,129,96,High,No,Yes,0,18-29,25-29.9,Below 130
+SYN00847,28,Male,28.6,155,123,76,Low,No,No,0,18-29,25-29.9,Below 130
+SYN00848,21,Male,33.6,110,125,83,Moderate,No,No,0,18-29,30+,Below 130
+SYN00849,73,Male,22.8,148,97,59,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00850,59,Female,22.3,97,151,82,Low,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00851,84,Male,26.5,119,112,71,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN00852,72,Male,31.8,110,144,79,Low,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN00853,83,Male,20.6,65,115,61,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00854,34,Female,18.8,152,115,86,Low,Yes,Yes,0,30-44,18.5-24.9,Below 130
+SYN00855,37,Male,31.8,108,148,61,High,No,Yes,0,30-44,30+,Higher systolic (140+)
+SYN00856,75,Male,24.4,133,144,83,Low,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00857,34,Female,25.5,91,130,66,Low,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN00858,21,Female,17.8,107,140,71,High,No,Yes,0,18-29,Below 18.5,Higher systolic (140+)
+SYN00859,63,Male,24.0,88,121,95,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00860,72,Female,27.5,147,126,88,High,No,Yes,0,60+,25-29.9,Below 130
+SYN00861,83,Female,32.3,121,114,95,Moderate,No,No,0,60+,30+,Below 130
+SYN00862,81,Male,23.5,122,142,100,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00863,26,Female,36.1,150,114,72,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN00864,70,Female,23.9,144,153,99,Moderate,No,Yes,1,60+,18.5-24.9,Higher systolic (140+)
+SYN00865,75,Female,23.9,133,120,63,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00866,65,Male,35.5,72,126,90,High,No,Yes,0,60+,30+,Below 130
+SYN00867,73,Female,28.6,93,140,75,High,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00868,74,Male,24.6,84,126,70,High,No,No,0,60+,18.5-24.9,Below 130
+SYN00869,48,Female,26.7,132,121,88,Moderate,Yes,No,0,45-59,25-29.9,Below 130
+SYN00870,20,Male,34.5,117,125,92,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN00871,49,Male,35.1,73,142,92,Moderate,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00872,31,Male,23.3,107,114,84,Low,Yes,No,0,30-44,18.5-24.9,Below 130
+SYN00873,25,Male,27.3,70,124,83,Moderate,Yes,Yes,0,18-29,25-29.9,Below 130
+SYN00874,26,Female,28.0,111,126,87,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00875,65,Male,22.4,66,142,85,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00876,52,Male,27.2,127,124,87,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00877,54,Male,27.5,123,159,83,Moderate,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN00878,68,Male,33.4,165,123,91,Moderate,No,No,0,60+,30+,Below 130
+SYN00879,55,Male,33.8,136,122,61,Moderate,No,Yes,0,45-59,30+,Below 130
+SYN00880,60,Female,25.8,100,123,79,High,No,No,0,60+,25-29.9,Below 130
+SYN00881,23,Female,26.4,135,102,64,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN00882,75,Female,31.0,73,107,84,Low,No,Yes,0,60+,30+,Below 130
+SYN00883,48,Female,24.5,85,116,101,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN00884,28,Male,30.6,121,146,75,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN00885,73,Male,27.0,65,125,83,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00886,67,Female,22.5,111,117,90,High,No,No,0,60+,18.5-24.9,Below 130
+SYN00887,21,Female,22.5,83,148,56,Low,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00888,31,Male,35.0,115,154,75,Low,No,Yes,0,30-44,30+,Higher systolic (140+)
+SYN00889,19,Male,26.7,82,149,85,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00890,36,Male,36.0,124,111,50,Moderate,No,No,0,30-44,30+,Below 130
+SYN00891,24,Male,24.8,113,117,69,High,No,No,0,18-29,18.5-24.9,Below 130
+SYN00892,66,Male,29.0,151,159,94,High,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00893,53,Male,39.9,112,130,93,Moderate,Yes,No,0,45-59,30+,Elevated systolic (130-139)
+SYN00894,84,Female,22.0,90,121,85,High,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN00895,68,Male,17.6,105,139,92,Low,Yes,No,0,60+,Below 18.5,Elevated systolic (130-139)
+SYN00896,59,Female,34.2,74,144,84,Moderate,No,Yes,0,45-59,30+,Higher systolic (140+)
+SYN00897,52,Female,23.2,123,116,88,High,No,No,0,45-59,18.5-24.9,Below 130
+SYN00898,21,Female,27.4,129,130,77,Moderate,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00899,22,Female,24.5,181,143,82,High,Yes,Yes,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN00900,59,Female,28.9,95,105,73,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00901,18,Male,22.6,105,126,96,Low,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN00902,20,Male,26.6,96,106,99,Moderate,No,Yes,0,18-29,25-29.9,Below 130
+SYN00903,32,Female,29.8,118,108,98,High,No,Yes,0,30-44,25-29.9,Below 130
+SYN00904,78,Male,22.3,123,116,76,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN00905,49,Female,23.9,111,135,70,High,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00906,66,Female,25.7,142,120,96,Low,No,No,0,60+,25-29.9,Below 130
+SYN00907,45,Male,20.1,95,114,88,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN00908,29,Female,25.3,140,127,85,Moderate,Yes,No,0,18-29,25-29.9,Below 130
+SYN00909,43,Male,28.1,127,105,73,Low,No,No,0,30-44,25-29.9,Below 130
+SYN00910,24,Male,25.4,112,134,86,Moderate,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN00911,70,Female,26.1,103,146,68,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00912,30,Female,27.4,180,125,89,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00913,43,Male,24.1,89,122,98,Low,Yes,No,0,30-44,18.5-24.9,Below 130
+SYN00914,84,Male,31.1,120,133,101,Low,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00915,58,Male,35.0,91,89,90,High,Yes,Yes,0,45-59,30+,Below 130
+SYN00916,49,Female,25.1,162,136,64,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00917,54,Female,30.0,137,182,83,High,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00918,71,Male,26.3,93,124,107,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN00919,35,Male,29.4,126,124,71,High,No,No,0,30-44,25-29.9,Below 130
+SYN00920,61,Female,35.6,119,139,80,Low,Yes,No,0,60+,30+,Elevated systolic (130-139)
+SYN00921,77,Male,30.1,98,156,98,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN00922,56,Male,18.3,133,144,88,Moderate,No,No,0,45-59,Below 18.5,Higher systolic (140+)
+SYN00923,48,Female,29.9,123,87,111,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN00924,27,Female,33.9,118,136,72,Low,No,No,0,18-29,30+,Elevated systolic (130-139)
+SYN00925,34,Male,26.3,111,172,69,Moderate,Yes,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00926,82,Male,32.7,124,137,96,High,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00927,54,Female,23.9,118,105,67,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN00928,38,Female,19.8,114,131,79,Low,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00929,46,Male,28.2,94,103,80,High,No,No,0,45-59,25-29.9,Below 130
+SYN00930,57,Female,18.4,159,148,93,Low,No,No,0,45-59,Below 18.5,Higher systolic (140+)
+SYN00931,54,Male,26.3,83,109,88,Low,Yes,No,0,45-59,25-29.9,Below 130
+SYN00932,65,Male,34.2,124,127,86,High,No,Yes,0,60+,30+,Below 130
+SYN00933,35,Male,17.6,103,111,76,Moderate,No,No,0,30-44,Below 18.5,Below 130
+SYN00934,62,Female,20.8,161,116,96,High,No,No,0,60+,18.5-24.9,Below 130
+SYN00935,48,Female,22.1,87,153,129,High,No,No,1,45-59,18.5-24.9,Higher systolic (140+)
+SYN00936,81,Female,27.2,91,128,89,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00937,28,Male,25.6,85,116,82,Low,No,Yes,0,18-29,25-29.9,Below 130
+SYN00938,28,Female,34.8,121,105,65,Low,No,No,0,18-29,30+,Below 130
+SYN00939,49,Female,32.5,74,92,73,High,Yes,No,0,45-59,30+,Below 130
+SYN00940,52,Female,30.1,99,103,78,High,No,Yes,0,45-59,30+,Below 130
+SYN00941,64,Female,28.3,65,128,75,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN00942,45,Female,29.5,119,144,81,Moderate,Yes,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN00943,80,Male,23.0,98,116,102,Low,Yes,No,0,60+,18.5-24.9,Below 130
+SYN00944,50,Male,32.0,70,154,96,Low,Yes,Yes,1,45-59,30+,Higher systolic (140+)
+SYN00945,26,Female,21.7,142,113,79,High,No,No,0,18-29,18.5-24.9,Below 130
+SYN00946,26,Female,31.8,75,122,67,Low,Yes,No,0,18-29,30+,Below 130
+SYN00947,84,Female,33.7,134,107,97,Moderate,Yes,No,0,60+,30+,Below 130
+SYN00948,27,Male,28.6,92,144,80,High,Yes,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN00949,82,Female,26.6,157,164,60,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00950,36,Male,29.6,133,94,90,Moderate,Yes,No,0,30-44,25-29.9,Below 130
+SYN00951,24,Female,16.0,84,120,93,Low,No,No,0,18-29,Below 18.5,Below 130
+SYN00952,38,Female,29.1,86,149,52,Low,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN00953,59,Male,26.9,129,100,71,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00954,47,Male,27.2,105,136,80,Low,No,Yes,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00955,71,Male,31.2,107,148,90,Low,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN00956,59,Male,27.1,148,127,75,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN00957,45,Male,21.6,91,136,71,Low,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00958,61,Male,26.8,115,158,90,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00959,84,Female,27.9,139,161,75,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00960,46,Female,28.1,135,125,88,Low,No,No,0,45-59,25-29.9,Below 130
+SYN00961,28,Female,28.3,108,116,68,Moderate,Yes,Yes,0,18-29,25-29.9,Below 130
+SYN00962,45,Female,32.9,104,109,65,High,Yes,No,0,45-59,30+,Below 130
+SYN00963,75,Female,21.9,65,144,90,Low,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00964,32,Female,28.4,82,101,84,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00965,82,Female,34.2,121,121,92,High,No,Yes,1,60+,30+,Below 130
+SYN00966,58,Male,18.5,108,128,75,Moderate,Yes,Yes,0,45-59,Below 18.5,Below 130
+SYN00967,58,Female,28.4,114,117,71,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN00968,39,Male,24.5,141,131,97,Moderate,Yes,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN00969,80,Female,25.6,79,172,63,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN00970,20,Male,22.8,105,124,96,Moderate,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN00971,38,Male,26.6,117,118,97,Low,No,No,0,30-44,25-29.9,Below 130
+SYN00972,46,Female,37.1,92,144,91,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN00973,50,Female,20.9,152,130,73,High,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00974,50,Male,21.4,137,152,71,Low,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN00975,28,Male,20.7,120,129,78,Low,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN00976,33,Female,36.5,162,122,65,Moderate,No,No,0,30-44,30+,Below 130
+SYN00977,24,Male,25.1,70,94,69,High,No,Yes,0,18-29,25-29.9,Below 130
+SYN00978,56,Male,27.4,112,97,89,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN00979,41,Female,25.4,122,93,89,Low,No,No,0,30-44,25-29.9,Below 130
+SYN00980,56,Female,22.6,86,133,68,Moderate,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN00981,58,Female,26.3,120,101,89,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00982,65,Male,40.3,81,149,86,Moderate,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN00983,55,Male,34.7,131,127,99,High,No,No,0,45-59,30+,Below 130
+SYN00984,62,Male,23.1,142,122,88,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN00985,57,Male,30.9,120,111,94,Low,Yes,No,0,45-59,30+,Below 130
+SYN00986,62,Female,23.2,65,137,87,Moderate,Yes,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN00987,59,Female,18.3,85,112,93,Low,No,Yes,0,45-59,Below 18.5,Below 130
+SYN00988,39,Female,32.8,128,108,66,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN00989,34,Female,33.5,113,147,80,Moderate,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00990,71,Male,32.9,65,132,81,Low,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN00991,41,Male,25.1,147,122,78,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN00992,55,Female,26.6,116,138,86,Low,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00993,31,Male,31.4,89,126,89,Moderate,No,No,0,30-44,30+,Below 130
+SYN00994,47,Male,29.5,140,133,86,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN00995,54,Female,25.5,93,111,79,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN00996,60,Male,19.1,93,163,72,Low,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN00997,53,Male,28.1,122,116,94,High,No,No,0,45-59,25-29.9,Below 130
+SYN00998,42,Male,33.1,162,154,85,High,No,No,0,30-44,30+,Higher systolic (140+)
+SYN00999,83,Male,21.3,157,123,69,High,No,No,0,60+,18.5-24.9,Below 130
+SYN01000,52,Female,30.8,122,141,79,High,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01001,72,Male,29.2,125,139,60,Low,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01002,68,Female,31.4,134,147,81,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN01003,55,Male,32.0,77,111,79,Low,No,No,0,45-59,30+,Below 130
+SYN01004,78,Female,23.9,130,145,74,High,Yes,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01005,26,Female,19.1,91,159,100,Low,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN01006,80,Male,24.7,121,121,67,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01007,75,Female,32.1,106,127,89,Moderate,No,No,0,60+,30+,Below 130
+SYN01008,52,Female,24.7,126,117,107,Low,No,No,1,45-59,18.5-24.9,Below 130
+SYN01009,67,Male,23.9,115,120,94,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01010,53,Female,18.0,65,157,81,Low,No,No,0,45-59,Below 18.5,Higher systolic (140+)
+SYN01011,36,Male,36.6,117,108,67,Moderate,Yes,No,0,30-44,30+,Below 130
+SYN01012,72,Female,31.8,130,109,65,High,No,No,0,60+,30+,Below 130
+SYN01013,34,Female,31.5,124,155,76,Moderate,No,Yes,0,30-44,30+,Higher systolic (140+)
+SYN01014,39,Male,32.5,109,137,73,Low,No,Yes,0,30-44,30+,Elevated systolic (130-139)
+SYN01015,53,Female,30.5,158,164,72,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01016,74,Female,26.2,121,118,77,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN01017,44,Male,26.6,124,128,80,Low,No,Yes,0,30-44,25-29.9,Below 130
+SYN01018,51,Male,25.3,141,114,87,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01019,20,Female,41.2,122,129,66,Low,No,No,0,18-29,30+,Below 130
+SYN01020,25,Male,30.4,87,94,73,Low,Yes,No,0,18-29,30+,Below 130
+SYN01021,21,Male,25.1,65,138,79,Low,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN01022,22,Male,29.9,99,132,79,High,Yes,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN01023,77,Female,22.2,133,125,103,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01024,75,Male,35.3,102,119,84,Low,Yes,No,0,60+,30+,Below 130
+SYN01025,73,Male,24.1,134,110,62,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN01026,21,Male,30.1,116,139,86,Low,No,No,0,18-29,30+,Elevated systolic (130-139)
+SYN01027,23,Female,33.0,148,105,88,High,Yes,No,0,18-29,30+,Below 130
+SYN01028,37,Male,29.5,104,135,79,Low,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01029,56,Male,28.0,125,163,66,Moderate,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01030,40,Female,27.6,126,153,102,Moderate,Yes,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01031,51,Male,27.2,154,99,68,High,No,No,0,45-59,25-29.9,Below 130
+SYN01032,29,Male,24.5,65,116,89,Moderate,No,No,0,18-29,18.5-24.9,Below 130
+SYN01033,67,Female,25.2,99,134,83,Moderate,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01034,39,Male,35.2,136,125,88,Moderate,No,No,0,30-44,30+,Below 130
+SYN01035,22,Female,26.9,155,101,101,Moderate,Yes,No,0,18-29,25-29.9,Below 130
+SYN01036,68,Male,23.4,119,133,88,Moderate,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01037,79,Male,24.8,104,126,74,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN01038,18,Male,33.2,133,160,94,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN01039,47,Female,31.0,136,121,73,Low,Yes,No,0,45-59,30+,Below 130
+SYN01040,74,Male,30.4,102,147,83,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN01041,66,Female,26.2,121,103,65,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01042,76,Male,30.5,145,107,69,Low,Yes,No,0,60+,30+,Below 130
+SYN01043,46,Male,24.2,165,139,82,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01044,43,Female,26.2,133,146,85,Low,Yes,Yes,0,30-44,25-29.9,Higher systolic (140+)
+SYN01045,66,Female,32.5,113,109,61,Moderate,No,No,0,60+,30+,Below 130
+SYN01046,28,Female,32.0,110,126,87,Moderate,No,No,0,18-29,30+,Below 130
+SYN01047,34,Male,22.4,128,101,71,Moderate,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01048,58,Female,23.1,109,123,96,Moderate,Yes,No,0,45-59,18.5-24.9,Below 130
+SYN01049,63,Female,28.1,117,141,77,Low,Yes,Yes,0,60+,25-29.9,Higher systolic (140+)
+SYN01050,26,Female,36.5,82,118,68,Low,No,No,0,18-29,30+,Below 130
+SYN01051,52,Female,17.5,148,122,82,Moderate,No,Yes,0,45-59,Below 18.5,Below 130
+SYN01052,42,Female,28.9,80,106,70,High,No,Yes,0,30-44,25-29.9,Below 130
+SYN01053,52,Female,20.3,100,114,96,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01054,83,Female,24.2,115,158,81,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01055,23,Male,25.6,168,127,79,Moderate,No,Yes,0,18-29,25-29.9,Below 130
+SYN01056,85,Female,25.3,100,108,88,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01057,48,Male,24.7,93,120,69,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN01058,70,Male,27.5,97,97,66,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN01059,46,Male,24.7,158,108,86,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN01060,39,Female,19.9,65,150,68,Low,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01061,70,Female,31.6,84,123,68,Moderate,No,No,0,60+,30+,Below 130
+SYN01062,64,Male,31.4,188,160,91,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN01063,27,Male,31.9,129,124,87,Moderate,No,No,0,18-29,30+,Below 130
+SYN01064,65,Male,19.5,81,125,66,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01065,69,Female,29.1,111,138,74,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01066,44,Female,31.0,114,85,70,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN01067,80,Female,22.1,136,130,102,Low,Yes,Yes,1,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01068,61,Female,27.5,164,125,92,High,No,Yes,0,60+,25-29.9,Below 130
+SYN01069,40,Male,26.9,123,153,76,Low,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01070,18,Female,37.1,97,143,88,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN01071,63,Female,37.5,134,106,65,Moderate,No,No,0,60+,30+,Below 130
+SYN01072,32,Male,18.8,92,148,73,Low,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01073,69,Male,40.5,83,121,82,Low,Yes,No,0,60+,30+,Below 130
+SYN01074,53,Female,22.7,65,110,86,Low,Yes,Yes,0,45-59,18.5-24.9,Below 130
+SYN01075,49,Female,32.6,68,130,80,Low,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN01076,29,Male,32.5,87,122,84,Low,No,Yes,0,18-29,30+,Below 130
+SYN01077,66,Male,22.3,79,154,82,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01078,29,Male,30.1,121,132,79,Low,No,Yes,0,18-29,30+,Elevated systolic (130-139)
+SYN01079,46,Male,26.9,78,130,77,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN01080,74,Male,30.4,65,142,76,Low,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN01081,80,Female,28.7,83,146,84,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01082,85,Female,33.7,99,140,86,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN01083,83,Male,27.9,95,152,83,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01084,55,Female,26.6,155,137,67,High,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN01085,31,Female,33.2,95,129,69,Low,No,No,0,30-44,30+,Below 130
+SYN01086,75,Female,30.5,137,148,86,Moderate,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN01087,72,Male,31.3,111,124,99,Low,No,No,0,60+,30+,Below 130
+SYN01088,85,Female,24.0,111,127,83,High,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01089,62,Female,22.1,89,157,76,Moderate,Yes,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01090,27,Female,24.5,110,155,84,Moderate,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN01091,52,Female,24.3,91,126,67,High,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01092,48,Male,31.6,117,118,97,High,No,No,0,45-59,30+,Below 130
+SYN01093,75,Female,32.6,105,152,83,High,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN01094,44,Male,26.7,86,140,73,Low,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01095,40,Female,34.9,140,132,79,Low,Yes,No,0,30-44,30+,Elevated systolic (130-139)
+SYN01096,23,Male,34.6,124,120,75,Low,No,No,0,18-29,30+,Below 130
+SYN01097,74,Male,28.8,99,132,97,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01098,69,Male,23.2,116,126,79,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN01099,20,Male,35.7,110,114,83,Low,Yes,Yes,0,18-29,30+,Below 130
+SYN01100,47,Female,27.2,88,128,88,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01101,50,Male,28.2,114,131,72,Low,No,Yes,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN01102,49,Male,25.7,95,119,83,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01103,80,Male,22.9,86,142,84,High,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01104,28,Male,19.9,67,149,62,Moderate,No,Yes,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN01105,38,Male,30.8,102,143,84,Moderate,No,Yes,0,30-44,30+,Higher systolic (140+)
+SYN01106,30,Male,23.4,128,121,80,Low,No,No,0,30-44,18.5-24.9,Below 130
+SYN01107,34,Male,43.4,93,140,83,Low,Yes,No,0,30-44,30+,Higher systolic (140+)
+SYN01108,79,Male,21.9,183,127,81,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN01109,81,Female,21.0,137,104,84,Moderate,Yes,No,0,60+,18.5-24.9,Below 130
+SYN01110,21,Female,30.2,149,138,97,Low,No,Yes,0,18-29,30+,Elevated systolic (130-139)
+SYN01111,60,Female,35.5,134,129,67,High,No,No,0,60+,30+,Below 130
+SYN01112,33,Female,27.8,164,173,77,Moderate,Yes,Yes,0,30-44,25-29.9,Higher systolic (140+)
+SYN01113,31,Female,30.5,90,152,89,High,Yes,No,0,30-44,30+,Higher systolic (140+)
+SYN01114,37,Female,17.9,65,139,87,Moderate,No,No,0,30-44,Below 18.5,Elevated systolic (130-139)
+SYN01115,31,Female,24.0,100,130,87,High,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN01116,51,Female,21.9,128,129,114,Low,Yes,No,0,45-59,18.5-24.9,Below 130
+SYN01117,85,Male,17.6,116,108,88,Low,No,No,0,60+,Below 18.5,Below 130
+SYN01118,57,Male,28.1,120,95,95,High,No,Yes,0,45-59,25-29.9,Below 130
+SYN01119,67,Male,16.0,149,110,77,High,No,Yes,0,60+,Below 18.5,Below 130
+SYN01120,51,Female,20.6,123,125,69,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01121,18,Female,24.7,134,88,77,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN01122,23,Male,23.2,86,116,90,Low,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN01123,36,Female,29.6,81,122,86,Moderate,No,Yes,0,30-44,25-29.9,Below 130
+SYN01124,34,Male,29.1,157,122,86,High,No,Yes,0,30-44,25-29.9,Below 130
+SYN01125,75,Female,32.1,115,114,78,Low,No,No,0,60+,30+,Below 130
+SYN01126,75,Female,31.4,95,120,77,Low,No,No,0,60+,30+,Below 130
+SYN01127,76,Male,33.4,95,157,79,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN01128,61,Female,27.5,94,138,90,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01129,55,Female,29.1,92,116,91,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01130,62,Male,30.2,76,125,69,Moderate,Yes,No,0,60+,30+,Below 130
+SYN01131,45,Female,28.2,70,125,90,High,No,No,0,45-59,25-29.9,Below 130
+SYN01132,63,Male,25.4,107,112,73,Low,No,No,0,60+,25-29.9,Below 130
+SYN01133,72,Female,25.8,95,112,87,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01134,69,Female,23.2,143,144,79,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01135,59,Male,29.7,120,118,100,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01136,21,Female,27.0,119,106,76,High,No,No,0,18-29,25-29.9,Below 130
+SYN01137,67,Male,24.1,91,125,83,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01138,42,Male,24.1,109,128,88,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN01139,68,Male,21.2,122,90,71,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01140,54,Female,32.6,132,125,80,Moderate,No,No,0,45-59,30+,Below 130
+SYN01141,77,Male,27.9,109,142,78,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01142,41,Male,23.0,142,134,75,Low,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN01143,81,Male,31.7,112,166,76,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN01144,75,Female,24.6,134,149,94,Moderate,No,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01145,40,Male,20.2,98,152,74,High,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01146,50,Female,32.8,65,176,88,Moderate,No,Yes,0,45-59,30+,Higher systolic (140+)
+SYN01147,54,Male,24.7,120,140,85,High,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN01148,70,Female,25.4,132,129,64,Low,No,No,0,60+,25-29.9,Below 130
+SYN01149,64,Male,27.7,128,144,87,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01150,75,Male,33.4,124,116,64,High,No,No,0,60+,30+,Below 130
+SYN01151,43,Female,27.6,102,128,89,Moderate,No,Yes,0,30-44,25-29.9,Below 130
+SYN01152,52,Male,21.3,89,114,75,High,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01153,47,Male,30.3,127,133,81,Moderate,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN01154,79,Female,25.0,124,114,65,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01155,38,Female,37.3,96,114,82,Moderate,Yes,Yes,0,30-44,30+,Below 130
+SYN01156,57,Male,27.5,143,133,92,Low,Yes,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN01157,26,Female,16.0,87,124,71,Low,Yes,No,0,18-29,Below 18.5,Below 130
+SYN01158,75,Female,29.4,96,91,74,Low,No,No,0,60+,25-29.9,Below 130
+SYN01159,44,Male,37.6,158,100,86,Low,No,No,0,30-44,30+,Below 130
+SYN01160,41,Female,35.7,136,105,87,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN01161,57,Male,37.0,102,110,52,High,Yes,No,1,45-59,30+,Below 130
+SYN01162,51,Female,22.2,120,133,105,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01163,75,Male,32.2,116,130,87,High,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01164,54,Female,23.7,65,145,89,Moderate,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN01165,53,Male,28.7,87,140,79,Low,Yes,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01166,25,Male,20.9,111,145,59,Low,Yes,Yes,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN01167,19,Female,24.1,102,137,89,High,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN01168,45,Female,24.0,119,130,74,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01169,85,Male,32.2,144,146,88,High,No,No,1,60+,30+,Higher systolic (140+)
+SYN01170,80,Male,31.7,103,143,78,Low,Yes,Yes,0,60+,30+,Higher systolic (140+)
+SYN01171,60,Male,28.9,82,133,84,Moderate,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01172,60,Female,20.5,121,149,72,Moderate,No,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01173,44,Male,25.9,103,85,91,High,No,No,0,30-44,25-29.9,Below 130
+SYN01174,30,Male,23.6,108,121,67,Low,Yes,Yes,0,30-44,18.5-24.9,Below 130
+SYN01175,18,Female,32.0,104,120,108,High,No,No,0,18-29,30+,Below 130
+SYN01176,41,Female,33.6,175,147,108,Moderate,No,No,0,30-44,30+,Higher systolic (140+)
+SYN01177,39,Female,33.0,65,154,101,High,No,Yes,0,30-44,30+,Higher systolic (140+)
+SYN01178,31,Male,23.6,101,100,96,Moderate,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01179,35,Female,16.0,112,151,80,Moderate,No,No,0,30-44,Below 18.5,Higher systolic (140+)
+SYN01180,19,Female,18.3,90,105,95,Moderate,No,Yes,0,18-29,Below 18.5,Below 130
+SYN01181,59,Male,34.9,137,105,80,High,No,No,0,45-59,30+,Below 130
+SYN01182,81,Female,25.4,135,122,62,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN01183,64,Male,23.6,111,120,99,Moderate,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN01184,48,Male,36.0,104,98,95,Moderate,Yes,Yes,0,45-59,30+,Below 130
+SYN01185,46,Male,34.1,109,138,81,Moderate,No,Yes,0,45-59,30+,Elevated systolic (130-139)
+SYN01186,38,Male,27.6,109,138,66,Moderate,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01187,27,Male,26.0,110,145,74,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN01188,58,Male,26.8,107,118,59,Moderate,Yes,No,0,45-59,25-29.9,Below 130
+SYN01189,56,Male,28.7,119,125,92,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01190,18,Female,35.8,133,125,62,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN01191,46,Female,29.7,78,156,84,Moderate,Yes,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01192,36,Male,31.3,83,85,71,High,No,Yes,0,30-44,30+,Below 130
+SYN01193,29,Female,33.6,65,109,64,Moderate,No,No,0,18-29,30+,Below 130
+SYN01194,65,Male,21.4,136,126,84,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01195,53,Male,31.4,119,106,77,Moderate,No,No,0,45-59,30+,Below 130
+SYN01196,61,Male,26.0,126,121,91,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN01197,66,Female,16.0,72,124,66,Low,No,Yes,0,60+,Below 18.5,Below 130
+SYN01198,84,Female,16.4,162,114,72,Moderate,No,No,0,60+,Below 18.5,Below 130
+SYN01199,72,Female,22.2,95,127,52,Moderate,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN01200,60,Male,30.3,117,137,55,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01201,77,Male,28.1,136,122,103,High,No,Yes,0,60+,25-29.9,Below 130
+SYN01202,50,Male,28.5,84,118,106,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN01203,84,Male,37.6,97,123,82,Low,Yes,No,0,60+,30+,Below 130
+SYN01204,69,Male,20.9,117,126,71,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01205,62,Male,27.4,192,95,77,Low,No,No,0,60+,25-29.9,Below 130
+SYN01206,79,Female,29.1,120,134,91,Moderate,Yes,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01207,53,Male,23.7,157,118,75,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01208,67,Female,27.6,146,149,84,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01209,37,Male,19.2,122,137,81,Low,Yes,Yes,1,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN01210,83,Male,34.8,84,147,74,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN01211,60,Female,24.0,142,108,75,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01212,71,Male,38.1,70,119,85,Moderate,No,No,0,60+,30+,Below 130
+SYN01213,49,Female,27.3,157,104,69,Moderate,Yes,No,0,45-59,25-29.9,Below 130
+SYN01214,76,Male,32.8,118,113,86,Low,Yes,Yes,0,60+,30+,Below 130
+SYN01215,23,Female,27.2,65,149,75,High,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN01216,25,Female,27.3,102,153,83,Moderate,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN01217,52,Male,24.5,130,105,98,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN01218,67,Female,28.1,105,118,79,Moderate,No,No,1,60+,25-29.9,Below 130
+SYN01219,73,Male,29.2,132,125,92,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01220,47,Male,23.4,88,137,59,Low,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01221,62,Female,26.8,75,94,75,Low,No,No,0,60+,25-29.9,Below 130
+SYN01222,55,Female,24.3,110,97,81,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01223,83,Female,39.5,113,135,104,High,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01224,62,Female,27.0,102,91,57,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01225,46,Female,35.5,146,118,80,Moderate,No,No,0,45-59,30+,Below 130
+SYN01226,83,Male,26.5,88,129,98,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01227,25,Female,28.8,121,133,72,Moderate,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN01228,84,Male,20.6,114,123,78,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01229,28,Female,25.2,68,119,85,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN01230,37,Male,28.6,75,141,83,High,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01231,73,Male,35.7,112,131,100,High,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01232,67,Female,28.7,167,114,86,High,Yes,No,0,60+,25-29.9,Below 130
+SYN01233,83,Male,34.7,128,127,97,Low,No,Yes,0,60+,30+,Below 130
+SYN01234,68,Female,30.8,65,133,77,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01235,61,Female,36.0,65,157,72,Moderate,Yes,No,1,60+,30+,Higher systolic (140+)
+SYN01236,41,Male,27.2,133,140,78,Low,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01237,18,Male,39.9,109,148,67,Low,No,Yes,0,18-29,30+,Higher systolic (140+)
+SYN01238,26,Female,25.0,144,115,87,Moderate,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN01239,38,Female,23.5,87,117,76,Moderate,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01240,20,Female,21.2,122,122,73,Moderate,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN01241,52,Female,39.6,136,123,87,Low,No,No,0,45-59,30+,Below 130
+SYN01242,70,Female,31.8,99,108,67,Moderate,Yes,Yes,0,60+,30+,Below 130
+SYN01243,83,Female,25.8,100,149,90,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01244,51,Male,34.0,113,142,75,Low,No,Yes,0,45-59,30+,Higher systolic (140+)
+SYN01245,77,Female,31.1,127,120,95,Moderate,Yes,Yes,1,60+,30+,Below 130
+SYN01246,85,Male,37.7,112,138,76,Low,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN01247,76,Male,19.5,139,130,89,High,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01248,49,Male,26.1,99,139,83,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN01249,40,Female,25.1,75,102,90,Low,No,No,0,30-44,25-29.9,Below 130
+SYN01250,84,Male,17.2,167,123,82,Low,Yes,No,0,60+,Below 18.5,Below 130
+SYN01251,34,Male,33.0,95,125,61,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN01252,45,Female,26.1,96,137,93,Low,No,Yes,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN01253,23,Male,31.3,110,115,80,Low,No,No,0,18-29,30+,Below 130
+SYN01254,71,Female,39.8,114,85,90,Moderate,No,Yes,0,60+,30+,Below 130
+SYN01255,62,Male,25.7,101,107,89,Low,No,No,0,60+,25-29.9,Below 130
+SYN01256,23,Female,25.3,112,125,72,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN01257,33,Male,28.1,111,127,70,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN01258,55,Female,32.6,117,156,89,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01259,54,Female,24.6,65,136,77,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01260,72,Female,24.2,165,127,92,Moderate,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN01261,36,Female,33.0,108,125,79,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN01262,80,Female,29.5,128,146,93,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01263,48,Female,16.9,73,115,86,Moderate,Yes,Yes,0,45-59,Below 18.5,Below 130
+SYN01264,73,Female,21.1,99,123,84,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01265,34,Male,35.3,93,106,77,Moderate,No,No,0,30-44,30+,Below 130
+SYN01266,20,Male,29.6,153,152,84,Low,Yes,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN01267,21,Male,23.5,96,133,95,High,Yes,Yes,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN01268,43,Male,26.6,133,113,80,Low,No,Yes,0,30-44,25-29.9,Below 130
+SYN01269,82,Female,27.6,94,124,87,High,No,No,0,60+,25-29.9,Below 130
+SYN01270,21,Female,31.3,99,135,82,High,Yes,Yes,0,18-29,30+,Elevated systolic (130-139)
+SYN01271,43,Female,20.4,105,121,82,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN01272,25,Female,23.1,148,116,102,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN01273,81,Female,28.9,65,114,95,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01274,63,Male,27.0,75,132,82,High,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01275,69,Male,30.5,65,120,84,Moderate,Yes,Yes,0,60+,30+,Below 130
+SYN01276,66,Male,21.1,82,118,73,Moderate,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN01277,62,Female,29.4,89,102,79,Low,No,No,0,60+,25-29.9,Below 130
+SYN01278,70,Male,33.2,67,127,85,High,No,Yes,0,60+,30+,Below 130
+SYN01279,18,Female,30.0,91,123,91,Low,No,Yes,0,18-29,25-29.9,Below 130
+SYN01280,76,Female,28.2,65,120,90,Low,No,No,1,60+,25-29.9,Below 130
+SYN01281,68,Female,27.0,83,130,68,Low,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01282,68,Male,23.2,146,139,93,Moderate,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01283,44,Female,27.1,123,139,80,High,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01284,72,Female,34.1,117,136,69,Moderate,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN01285,43,Female,26.9,84,122,97,Low,No,Yes,0,30-44,25-29.9,Below 130
+SYN01286,21,Female,22.9,69,116,99,Moderate,No,No,0,18-29,18.5-24.9,Below 130
+SYN01287,79,Female,24.9,80,107,84,Moderate,Yes,No,0,60+,18.5-24.9,Below 130
+SYN01288,33,Female,28.5,111,115,90,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN01289,24,Female,25.6,136,126,90,Low,No,No,0,18-29,25-29.9,Below 130
+SYN01290,60,Female,30.0,137,112,98,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01291,33,Female,30.2,130,128,90,Moderate,No,No,1,30-44,30+,Below 130
+SYN01292,76,Female,32.1,91,109,65,High,No,No,0,60+,30+,Below 130
+SYN01293,48,Male,34.9,113,96,105,Moderate,No,No,0,45-59,30+,Below 130
+SYN01294,18,Female,32.7,103,141,94,Low,No,Yes,0,18-29,30+,Higher systolic (140+)
+SYN01295,82,Male,22.6,106,117,75,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN01296,52,Male,22.8,169,111,69,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN01297,35,Female,27.1,65,106,87,High,No,No,0,30-44,25-29.9,Below 130
+SYN01298,64,Female,25.2,105,134,78,Moderate,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01299,54,Female,21.6,146,151,85,Low,No,Yes,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN01300,20,Female,25.2,71,119,90,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN01301,69,Female,25.0,94,122,74,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01302,45,Female,24.0,97,145,68,Low,Yes,Yes,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN01303,65,Female,25.9,106,93,86,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01304,78,Female,33.6,67,161,75,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN01305,59,Male,28.5,129,170,83,High,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01306,63,Female,40.4,131,85,65,Moderate,No,No,1,60+,30+,Below 130
+SYN01307,35,Male,28.4,126,124,78,Low,No,No,0,30-44,25-29.9,Below 130
+SYN01308,34,Female,26.0,88,113,90,Moderate,Yes,No,0,30-44,25-29.9,Below 130
+SYN01309,46,Male,27.5,114,121,88,Moderate,No,No,1,45-59,25-29.9,Below 130
+SYN01310,75,Female,28.8,87,118,72,Low,No,No,0,60+,25-29.9,Below 130
+SYN01311,53,Male,29.8,103,141,67,High,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01312,41,Male,38.3,172,124,81,High,No,No,0,30-44,30+,Below 130
+SYN01313,71,Female,23.1,115,110,88,Low,Yes,No,0,60+,18.5-24.9,Below 130
+SYN01314,76,Male,32.0,79,123,86,Moderate,Yes,No,0,60+,30+,Below 130
+SYN01315,79,Female,28.6,117,135,75,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01316,38,Female,19.3,74,105,85,Low,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01317,66,Male,31.5,78,96,99,Moderate,No,No,0,60+,30+,Below 130
+SYN01318,58,Male,34.1,83,162,83,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01319,48,Female,23.0,100,114,61,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN01320,44,Male,27.5,138,124,83,High,Yes,No,0,30-44,25-29.9,Below 130
+SYN01321,25,Male,18.5,128,119,106,Moderate,No,No,0,18-29,Below 18.5,Below 130
+SYN01322,36,Male,21.0,127,136,66,Low,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN01323,55,Female,32.9,81,158,81,Moderate,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01324,78,Male,25.1,97,136,78,High,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01325,76,Female,21.7,120,99,82,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN01326,30,Male,28.7,94,101,83,High,No,No,0,30-44,25-29.9,Below 130
+SYN01327,64,Male,24.8,104,119,95,High,No,No,0,60+,18.5-24.9,Below 130
+SYN01328,23,Male,25.1,124,121,82,Low,Yes,Yes,0,18-29,25-29.9,Below 130
+SYN01329,63,Male,31.3,102,95,96,Moderate,No,No,0,60+,30+,Below 130
+SYN01330,41,Male,21.5,118,141,80,Moderate,No,Yes,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01331,48,Female,22.8,157,106,77,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN01332,66,Female,28.3,107,153,73,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01333,46,Male,32.5,145,159,59,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01334,72,Female,33.9,128,122,84,Low,Yes,Yes,1,60+,30+,Below 130
+SYN01335,54,Male,24.0,71,134,106,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01336,85,Female,32.4,81,104,86,Moderate,No,Yes,0,60+,30+,Below 130
+SYN01337,61,Male,23.4,89,137,89,Moderate,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01338,38,Female,37.0,88,117,76,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN01339,70,Female,21.6,109,106,78,Low,Yes,No,0,60+,18.5-24.9,Below 130
+SYN01340,45,Female,34.4,129,121,93,Low,No,No,0,45-59,30+,Below 130
+SYN01341,54,Female,24.1,147,118,105,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01342,27,Female,38.0,121,120,99,Moderate,Yes,Yes,0,18-29,30+,Below 130
+SYN01343,26,Female,30.6,100,143,91,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN01344,57,Male,22.2,65,112,81,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN01345,30,Male,24.8,114,157,84,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01346,85,Male,31.6,113,102,72,High,No,No,0,60+,30+,Below 130
+SYN01347,76,Male,33.0,117,155,64,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN01348,65,Male,27.1,171,108,67,Low,Yes,Yes,0,60+,25-29.9,Below 130
+SYN01349,67,Male,27.7,147,126,82,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01350,58,Female,31.4,134,117,77,Moderate,No,Yes,0,45-59,30+,Below 130
+SYN01351,22,Male,28.2,85,120,63,High,Yes,No,0,18-29,25-29.9,Below 130
+SYN01352,44,Female,20.8,98,140,81,High,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01353,51,Female,23.3,109,153,77,Moderate,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN01354,80,Male,28.7,90,147,67,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01355,32,Female,33.8,126,119,77,Moderate,No,No,0,30-44,30+,Below 130
+SYN01356,51,Male,35.9,122,129,77,High,No,No,0,45-59,30+,Below 130
+SYN01357,41,Male,31.6,82,112,74,Moderate,No,Yes,0,30-44,30+,Below 130
+SYN01358,27,Male,29.0,146,108,92,High,No,No,0,18-29,25-29.9,Below 130
+SYN01359,25,Male,31.4,115,105,58,Moderate,No,No,0,18-29,30+,Below 130
+SYN01360,42,Male,24.0,65,118,57,Low,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01361,23,Female,26.7,111,130,81,Moderate,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN01362,22,Male,23.2,120,92,82,Moderate,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN01363,41,Female,21.0,139,125,86,Low,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01364,31,Female,29.2,103,153,75,Low,No,Yes,0,30-44,25-29.9,Higher systolic (140+)
+SYN01365,55,Female,28.5,135,146,70,Moderate,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01366,19,Female,31.1,117,115,81,Low,No,Yes,0,18-29,30+,Below 130
+SYN01367,38,Male,30.3,75,101,76,Low,No,No,0,30-44,30+,Below 130
+SYN01368,48,Female,28.8,72,134,100,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
+SYN01369,83,Male,30.4,143,85,77,Moderate,No,Yes,0,60+,30+,Below 130
+SYN01370,61,Male,27.3,145,146,80,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01371,77,Male,29.6,121,122,111,High,No,Yes,0,60+,25-29.9,Below 130
+SYN01372,41,Male,23.7,154,159,79,High,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01373,48,Female,29.4,142,95,88,Moderate,Yes,No,0,45-59,25-29.9,Below 130
+SYN01374,46,Female,31.0,131,143,89,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01375,78,Male,24.0,86,124,90,Moderate,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN01376,83,Male,27.8,160,120,84,Low,Yes,No,0,60+,25-29.9,Below 130
+SYN01377,83,Male,24.3,127,101,83,High,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01378,69,Female,24.8,101,137,82,Moderate,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01379,52,Female,21.7,93,138,74,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01380,54,Female,34.1,119,158,85,Moderate,Yes,No,0,45-59,30+,Higher systolic (140+)
+SYN01381,84,Female,33.0,65,144,105,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN01382,37,Female,30.3,132,115,96,High,Yes,No,0,30-44,30+,Below 130
+SYN01383,41,Male,37.8,85,108,85,Low,No,No,0,30-44,30+,Below 130
+SYN01384,78,Female,26.5,122,101,91,High,No,Yes,0,60+,25-29.9,Below 130
+SYN01385,44,Male,43.3,97,153,71,Low,No,No,0,30-44,30+,Higher systolic (140+)
+SYN01386,33,Male,26.3,105,112,78,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN01387,56,Male,28.8,91,153,92,High,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN01388,40,Female,25.4,107,135,99,Moderate,Yes,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01389,78,Female,29.4,165,132,72,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01390,79,Male,31.8,151,120,75,High,Yes,Yes,0,60+,30+,Below 130
+SYN01391,38,Female,26.9,122,138,107,High,Yes,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01392,54,Male,36.7,111,126,82,Low,No,No,0,45-59,30+,Below 130
+SYN01393,84,Male,28.7,136,119,103,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01394,68,Female,28.9,144,139,83,High,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01395,32,Male,22.8,89,123,84,Low,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01396,58,Female,29.7,110,112,77,Moderate,Yes,No,0,45-59,25-29.9,Below 130
+SYN01397,60,Female,26.8,65,137,92,Moderate,Yes,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01398,62,Male,24.3,143,125,97,Low,Yes,No,0,60+,18.5-24.9,Below 130
+SYN01399,19,Male,23.5,170,135,69,High,No,Yes,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN01400,38,Female,41.4,114,118,77,Low,No,No,0,30-44,30+,Below 130
+SYN01401,76,Male,26.1,65,104,92,High,No,Yes,0,60+,25-29.9,Below 130
+SYN01402,34,Male,19.9,129,157,79,Moderate,Yes,Yes,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01403,38,Male,23.9,87,154,75,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01404,39,Female,27.2,93,142,93,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01405,30,Female,30.3,130,119,94,Moderate,No,No,0,30-44,30+,Below 130
+SYN01406,28,Male,30.4,119,121,76,High,No,No,0,18-29,30+,Below 130
+SYN01407,41,Male,31.0,98,151,84,Moderate,No,No,0,30-44,30+,Higher systolic (140+)
+SYN01408,77,Male,24.1,94,120,66,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN01409,18,Female,29.3,116,115,70,Moderate,Yes,Yes,0,18-29,25-29.9,Below 130
+SYN01410,37,Female,22.9,101,160,82,Low,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01411,22,Male,24.3,81,125,81,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN01412,56,Female,22.7,103,158,69,Moderate,Yes,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN01413,35,Female,21.3,122,101,72,Moderate,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01414,71,Male,33.0,107,135,68,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01415,57,Male,31.1,72,163,86,Moderate,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01416,71,Female,32.6,140,127,57,Moderate,No,Yes,0,60+,30+,Below 130
+SYN01417,61,Female,27.7,65,121,69,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01418,47,Female,31.5,100,105,59,Moderate,No,No,0,45-59,30+,Below 130
+SYN01419,76,Male,18.3,95,145,86,High,No,No,0,60+,Below 18.5,Higher systolic (140+)
+SYN01420,50,Female,32.0,116,112,59,Low,No,Yes,0,45-59,30+,Below 130
+SYN01421,82,Male,28.4,128,124,81,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01422,85,Female,30.8,144,104,101,Low,No,No,0,60+,30+,Below 130
+SYN01423,58,Male,29.5,92,154,101,High,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN01424,63,Male,22.4,128,147,59,Moderate,No,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01425,35,Male,19.7,117,125,85,Moderate,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01426,73,Male,23.8,65,105,69,High,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01427,63,Male,30.4,165,154,67,Moderate,No,Yes,0,60+,30+,Higher systolic (140+)
+SYN01428,79,Female,31.1,72,119,80,Low,No,No,0,60+,30+,Below 130
+SYN01429,36,Male,20.4,124,106,96,Moderate,No,No,0,30-44,18.5-24.9,Below 130
+SYN01430,71,Male,22.4,123,94,88,Low,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01431,49,Male,23.7,120,114,72,High,No,No,0,45-59,18.5-24.9,Below 130
+SYN01432,30,Female,25.6,98,100,89,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN01433,29,Male,20.4,135,115,54,Moderate,Yes,Yes,0,18-29,18.5-24.9,Below 130
+SYN01434,56,Female,20.1,68,139,72,High,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01435,39,Male,23.2,110,119,71,Moderate,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01436,24,Male,27.9,96,132,82,Moderate,Yes,Yes,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN01437,47,Female,21.4,93,113,79,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN01438,62,Male,26.9,124,127,79,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01439,39,Male,33.0,142,161,79,High,No,Yes,0,30-44,30+,Higher systolic (140+)
+SYN01440,82,Female,20.7,102,120,81,High,No,No,0,60+,18.5-24.9,Below 130
+SYN01441,71,Female,26.4,134,133,87,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01442,52,Female,32.8,113,98,83,Low,No,Yes,0,45-59,30+,Below 130
+SYN01443,81,Male,25.3,87,153,78,Low,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01444,47,Male,24.5,105,117,86,High,Yes,No,0,45-59,18.5-24.9,Below 130
+SYN01445,27,Male,33.6,104,145,91,Low,Yes,No,0,18-29,30+,Higher systolic (140+)
+SYN01446,20,Male,25.9,92,124,74,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN01447,81,Male,33.2,124,137,80,Moderate,Yes,No,0,60+,30+,Elevated systolic (130-139)
+SYN01448,83,Female,29.7,119,138,95,Low,Yes,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01449,68,Female,25.7,67,118,68,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01450,25,Female,30.0,66,146,103,High,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN01451,37,Female,29.2,124,112,65,Moderate,No,No,1,30-44,25-29.9,Below 130
+SYN01452,20,Male,32.8,89,140,77,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN01453,21,Female,24.6,120,119,70,Moderate,No,No,0,18-29,18.5-24.9,Below 130
+SYN01454,34,Female,27.7,134,132,107,High,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01455,56,Female,27.2,76,118,75,Moderate,No,Yes,0,45-59,25-29.9,Below 130
+SYN01456,22,Female,31.2,72,127,75,Moderate,No,No,0,18-29,30+,Below 130
+SYN01457,84,Female,22.2,159,107,77,Moderate,No,Yes,1,60+,18.5-24.9,Below 130
+SYN01458,48,Female,32.8,122,130,82,Low,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN01459,35,Male,29.9,100,127,77,Low,Yes,No,1,30-44,25-29.9,Below 130
+SYN01460,53,Female,20.7,86,116,79,High,Yes,Yes,0,45-59,18.5-24.9,Below 130
+SYN01461,71,Female,33.8,98,125,50,Moderate,No,No,0,60+,30+,Below 130
+SYN01462,39,Female,39.1,79,128,82,Low,No,Yes,0,30-44,30+,Below 130
+SYN01463,21,Male,32.7,137,115,81,Low,Yes,No,0,18-29,30+,Below 130
+SYN01464,21,Male,34.9,90,124,93,High,No,Yes,0,18-29,30+,Below 130
+SYN01465,75,Male,27.9,143,108,97,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN01466,25,Male,18.9,101,168,79,Moderate,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN01467,61,Male,17.9,83,145,91,Low,No,No,0,60+,Below 18.5,Higher systolic (140+)
+SYN01468,44,Male,28.8,100,131,68,High,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01469,70,Female,24.4,65,147,90,High,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01470,22,Male,22.7,109,90,74,Moderate,No,No,0,18-29,18.5-24.9,Below 130
+SYN01471,79,Female,27.2,107,85,67,Low,No,No,0,60+,25-29.9,Below 130
+SYN01472,65,Female,30.7,135,119,79,Moderate,Yes,No,1,60+,30+,Below 130
+SYN01473,48,Male,19.9,65,101,98,High,No,No,0,45-59,18.5-24.9,Below 130
+SYN01474,32,Female,25.2,145,122,83,Moderate,No,Yes,0,30-44,25-29.9,Below 130
+SYN01475,84,Female,35.4,135,130,99,High,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01476,38,Male,21.9,147,143,72,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01477,51,Female,32.0,111,106,94,Low,No,No,0,45-59,30+,Below 130
+SYN01478,44,Female,25.0,140,133,73,Moderate,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN01479,33,Male,30.3,71,126,84,High,No,No,0,30-44,30+,Below 130
+SYN01480,46,Male,33.2,132,132,84,Low,Yes,No,0,45-59,30+,Elevated systolic (130-139)
+SYN01481,28,Female,31.4,90,117,89,Low,No,No,0,18-29,30+,Below 130
+SYN01482,18,Male,32.2,66,151,84,Moderate,No,Yes,0,18-29,30+,Higher systolic (140+)
+SYN01483,37,Male,21.5,81,124,72,Moderate,Yes,No,0,30-44,18.5-24.9,Below 130
+SYN01484,25,Female,33.3,112,158,92,High,No,Yes,0,18-29,30+,Higher systolic (140+)
+SYN01485,46,Female,23.1,89,112,102,Low,No,No,0,45-59,18.5-24.9,Below 130
+SYN01486,76,Female,28.8,123,139,74,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01487,29,Female,28.8,65,125,59,Low,Yes,Yes,0,18-29,25-29.9,Below 130
+SYN01488,18,Female,30.0,65,120,87,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN01489,25,Female,29.3,150,137,77,Moderate,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN01490,52,Female,23.1,137,121,79,Moderate,Yes,No,0,45-59,18.5-24.9,Below 130
+SYN01491,36,Female,20.5,83,85,88,Moderate,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01492,51,Female,32.0,112,85,76,Low,Yes,No,0,45-59,30+,Below 130
+SYN01493,19,Female,28.5,141,149,78,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN01494,40,Female,33.5,124,148,80,High,No,No,0,30-44,30+,Higher systolic (140+)
+SYN01495,45,Female,27.3,116,160,99,Moderate,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01496,47,Male,20.2,143,126,81,Low,Yes,Yes,0,45-59,18.5-24.9,Below 130
+SYN01497,55,Female,32.5,92,103,66,Moderate,No,No,0,45-59,30+,Below 130
+SYN01498,71,Male,25.6,113,118,67,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN01499,49,Male,29.3,112,126,83,Low,No,Yes,0,45-59,25-29.9,Below 130
+SYN01500,75,Male,24.1,104,108,67,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01501,54,Male,36.1,101,156,62,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01502,35,Female,22.9,114,166,89,Low,No,Yes,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01503,33,Male,25.7,113,135,89,Moderate,No,Yes,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01504,39,Female,28.1,83,126,77,Low,No,Yes,0,30-44,25-29.9,Below 130
+SYN01505,58,Female,21.8,134,103,85,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01506,34,Female,29.2,85,154,83,High,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01507,80,Female,35.9,106,127,88,Moderate,No,Yes,0,60+,30+,Below 130
+SYN01508,50,Female,24.9,104,121,88,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01509,76,Female,29.6,122,135,50,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01510,64,Male,16.0,65,115,78,Low,Yes,No,0,60+,Below 18.5,Below 130
+SYN01511,40,Male,27.3,137,129,87,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN01512,33,Female,25.9,93,100,76,Moderate,Yes,No,0,30-44,25-29.9,Below 130
+SYN01513,68,Male,23.2,146,146,81,High,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01514,40,Female,33.1,99,124,90,High,No,Yes,0,30-44,30+,Below 130
+SYN01515,34,Female,25.8,111,147,82,High,Yes,Yes,0,30-44,25-29.9,Higher systolic (140+)
+SYN01516,81,Male,26.6,166,122,99,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01517,50,Male,25.5,104,124,95,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01518,21,Female,17.5,147,104,80,High,No,No,0,18-29,Below 18.5,Below 130
+SYN01519,51,Female,21.6,113,140,79,High,No,No,0,45-59,18.5-24.9,Higher systolic (140+)
+SYN01520,49,Female,32.5,124,110,50,Moderate,Yes,No,0,45-59,30+,Below 130
+SYN01521,76,Female,16.5,114,117,77,High,No,No,0,60+,Below 18.5,Below 130
+SYN01522,66,Female,23.5,136,126,65,High,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01523,31,Male,25.4,93,128,84,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN01524,28,Male,36.6,84,95,83,Low,No,No,0,18-29,30+,Below 130
+SYN01525,59,Female,31.5,94,122,89,Low,Yes,Yes,0,45-59,30+,Below 130
+SYN01526,21,Male,24.6,115,140,98,Moderate,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN01527,39,Female,34.3,106,119,81,Low,Yes,Yes,0,30-44,30+,Below 130
+SYN01528,27,Female,23.6,132,122,108,Moderate,No,No,0,18-29,18.5-24.9,Below 130
+SYN01529,19,Female,32.7,149,129,84,Moderate,No,No,0,18-29,30+,Below 130
+SYN01530,80,Male,20.4,85,124,65,High,No,No,0,60+,18.5-24.9,Below 130
+SYN01531,24,Male,33.1,91,107,74,High,No,No,0,18-29,30+,Below 130
+SYN01532,18,Male,25.4,72,125,77,Moderate,No,Yes,0,18-29,25-29.9,Below 130
+SYN01533,81,Female,22.2,169,144,88,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01534,30,Male,26.4,121,107,70,Low,No,No,0,30-44,25-29.9,Below 130
+SYN01535,73,Female,28.9,125,119,77,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN01536,20,Female,24.9,74,101,79,Low,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN01537,28,Male,30.4,112,143,76,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN01538,25,Female,24.5,126,124,91,High,No,No,0,18-29,18.5-24.9,Below 130
+SYN01539,66,Male,30.7,105,111,89,Moderate,No,Yes,0,60+,30+,Below 130
+SYN01540,60,Male,29.8,142,128,95,Moderate,Yes,No,0,60+,25-29.9,Below 130
+SYN01541,50,Male,27.2,177,104,77,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01542,34,Female,25.2,85,107,95,High,No,No,0,30-44,25-29.9,Below 130
+SYN01543,24,Female,28.3,83,100,65,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN01544,56,Male,30.4,87,107,64,Moderate,No,Yes,0,45-59,30+,Below 130
+SYN01545,33,Male,38.2,157,150,66,Low,No,No,0,30-44,30+,Higher systolic (140+)
+SYN01546,58,Male,32.4,141,113,81,Moderate,No,Yes,0,45-59,30+,Below 130
+SYN01547,64,Male,32.6,108,134,95,Low,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01548,75,Female,43.6,113,111,74,Moderate,No,No,0,60+,30+,Below 130
+SYN01549,51,Female,30.2,89,140,75,Moderate,No,Yes,1,45-59,30+,Higher systolic (140+)
+SYN01550,18,Male,30.0,137,108,78,Low,No,No,0,18-29,25-29.9,Below 130
+SYN01551,37,Female,31.2,101,127,88,Moderate,No,No,0,30-44,30+,Below 130
+SYN01552,76,Male,22.3,105,127,75,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01553,54,Female,25.2,129,168,75,Low,No,Yes,1,45-59,25-29.9,Higher systolic (140+)
+SYN01554,60,Male,24.9,107,137,65,Low,Yes,Yes,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01555,49,Male,30.9,105,115,74,Low,No,No,0,45-59,30+,Below 130
+SYN01556,29,Female,26.6,112,138,95,High,No,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN01557,78,Female,28.2,134,164,82,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01558,70,Male,33.2,158,97,72,Moderate,No,No,0,60+,30+,Below 130
+SYN01559,85,Female,32.0,128,111,96,Moderate,No,No,0,60+,30+,Below 130
+SYN01560,76,Male,26.7,134,122,74,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01561,37,Male,24.0,106,118,98,High,No,No,0,30-44,18.5-24.9,Below 130
+SYN01562,35,Male,33.4,92,120,98,Moderate,No,No,0,30-44,30+,Below 130
+SYN01563,34,Female,31.5,130,103,82,Low,No,No,0,30-44,30+,Below 130
+SYN01564,80,Male,19.1,117,151,63,Moderate,No,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01565,55,Female,25.9,72,100,108,High,No,No,0,45-59,25-29.9,Below 130
+SYN01566,48,Male,28.4,103,122,86,Low,No,No,0,45-59,25-29.9,Below 130
+SYN01567,83,Male,31.5,110,145,77,Moderate,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN01568,59,Female,32.2,98,125,92,Moderate,No,No,0,45-59,30+,Below 130
+SYN01569,79,Female,29.0,153,108,89,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01570,84,Female,30.5,125,102,97,Moderate,Yes,No,0,60+,30+,Below 130
+SYN01571,23,Male,27.8,150,122,73,Moderate,No,No,0,18-29,25-29.9,Below 130
+SYN01572,42,Female,24.0,119,112,85,High,No,No,0,30-44,18.5-24.9,Below 130
+SYN01573,67,Female,26.1,114,130,67,Moderate,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01574,73,Male,27.6,86,101,89,Low,No,No,0,60+,25-29.9,Below 130
+SYN01575,28,Male,27.3,112,141,81,High,No,No,1,18-29,25-29.9,Higher systolic (140+)
+SYN01576,39,Male,17.7,112,128,84,Moderate,No,No,0,30-44,Below 18.5,Below 130
+SYN01577,55,Male,25.4,74,129,79,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01578,72,Male,27.8,97,152,78,Moderate,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01579,25,Male,26.0,103,118,71,High,No,Yes,0,18-29,25-29.9,Below 130
+SYN01580,58,Female,26.2,124,113,90,Moderate,No,Yes,0,45-59,25-29.9,Below 130
+SYN01581,38,Male,30.0,125,116,99,Low,No,Yes,0,30-44,25-29.9,Below 130
+SYN01582,32,Male,21.9,96,123,74,Low,No,No,0,30-44,18.5-24.9,Below 130
+SYN01583,53,Male,19.0,125,124,88,Low,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01584,46,Male,25.7,107,111,86,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01585,61,Male,31.5,65,90,81,Low,No,No,0,60+,30+,Below 130
+SYN01586,39,Female,36.3,98,116,63,Moderate,Yes,Yes,0,30-44,30+,Below 130
+SYN01587,73,Male,31.6,142,132,65,Moderate,No,Yes,0,60+,30+,Elevated systolic (130-139)
+SYN01588,23,Male,19.9,65,128,72,High,No,No,0,18-29,18.5-24.9,Below 130
+SYN01589,76,Female,26.3,115,148,55,Moderate,No,Yes,0,60+,25-29.9,Higher systolic (140+)
+SYN01590,20,Male,28.8,156,161,98,High,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN01591,68,Female,28.4,91,140,85,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01592,41,Male,30.3,112,151,81,Low,No,No,0,30-44,30+,Higher systolic (140+)
+SYN01593,44,Male,22.7,75,140,55,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01594,19,Female,27.8,158,157,59,Low,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN01595,65,Female,29.7,110,159,81,High,Yes,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01596,29,Male,31.8,113,143,105,Moderate,No,No,0,18-29,30+,Higher systolic (140+)
+SYN01597,62,Female,23.3,150,139,73,Low,No,Yes,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01598,67,Male,25.7,131,122,91,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN01599,75,Female,16.0,87,125,75,Moderate,No,Yes,0,60+,Below 18.5,Below 130
+SYN01600,66,Male,24.3,94,120,82,High,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN01601,38,Male,24.8,126,137,96,Moderate,No,Yes,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN01602,68,Male,22.2,95,113,77,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01603,74,Female,28.4,65,123,73,Low,Yes,No,0,60+,25-29.9,Below 130
+SYN01604,39,Male,27.2,111,85,98,Moderate,No,Yes,0,30-44,25-29.9,Below 130
+SYN01605,26,Female,16.0,71,157,82,Moderate,No,No,0,18-29,Below 18.5,Higher systolic (140+)
+SYN01606,78,Female,28.6,157,122,94,Low,No,No,1,60+,25-29.9,Below 130
+SYN01607,28,Female,22.7,117,134,73,Low,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN01608,58,Male,30.0,87,152,98,High,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01609,34,Male,20.8,92,131,84,Moderate,Yes,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN01610,26,Female,27.7,65,152,86,Moderate,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN01611,70,Female,26.0,81,104,83,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01612,27,Male,29.1,140,169,75,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN01613,63,Female,28.1,174,146,81,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01614,65,Female,26.2,132,130,76,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01615,22,Male,19.5,109,152,93,Low,No,No,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN01616,29,Female,19.8,100,105,79,High,No,No,0,18-29,18.5-24.9,Below 130
+SYN01617,72,Male,24.5,85,121,63,High,No,No,0,60+,18.5-24.9,Below 130
+SYN01618,52,Male,27.5,170,152,61,Moderate,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01619,26,Female,24.3,107,92,60,Low,No,No,0,18-29,18.5-24.9,Below 130
+SYN01620,85,Female,30.8,171,136,88,Low,No,No,1,60+,30+,Elevated systolic (130-139)
+SYN01621,36,Male,26.0,151,136,67,Low,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01622,18,Male,22.5,65,161,85,High,No,Yes,0,18-29,18.5-24.9,Higher systolic (140+)
+SYN01623,80,Male,26.1,93,98,83,High,Yes,No,0,60+,25-29.9,Below 130
+SYN01624,19,Female,28.7,93,155,80,Moderate,Yes,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN01625,55,Male,29.2,110,116,86,High,No,Yes,0,45-59,25-29.9,Below 130
+SYN01626,85,Male,37.3,110,118,83,Low,No,Yes,0,60+,30+,Below 130
+SYN01627,57,Female,24.0,196,104,50,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN01628,57,Male,27.1,82,106,77,Low,Yes,No,0,45-59,25-29.9,Below 130
+SYN01629,44,Male,29.7,118,133,86,Low,No,No,0,30-44,25-29.9,Elevated systolic (130-139)
+SYN01630,26,Female,27.4,129,106,101,High,No,No,0,18-29,25-29.9,Below 130
+SYN01631,56,Female,24.9,112,139,101,High,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01632,79,Male,19.4,115,114,65,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01633,24,Female,24.8,83,104,77,Low,Yes,No,0,18-29,18.5-24.9,Below 130
+SYN01634,77,Female,21.9,115,116,62,Moderate,Yes,Yes,0,60+,18.5-24.9,Below 130
+SYN01635,46,Female,18.5,126,132,99,Low,No,Yes,0,45-59,Below 18.5,Elevated systolic (130-139)
+SYN01636,54,Male,23.4,121,121,93,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01637,29,Female,22.1,128,127,85,Moderate,No,Yes,0,18-29,18.5-24.9,Below 130
+SYN01638,60,Male,30.5,152,139,83,Low,No,No,1,60+,30+,Elevated systolic (130-139)
+SYN01639,30,Male,30.6,138,145,98,Low,Yes,No,0,30-44,30+,Higher systolic (140+)
+SYN01640,36,Male,22.8,114,120,96,Low,No,No,0,30-44,18.5-24.9,Below 130
+SYN01641,67,Male,26.1,79,107,95,High,Yes,Yes,0,60+,25-29.9,Below 130
+SYN01642,21,Female,17.8,95,127,86,Moderate,No,No,0,18-29,Below 18.5,Below 130
+SYN01643,48,Female,24.9,106,134,77,Moderate,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01644,58,Female,29.6,119,100,90,Low,No,No,0,45-59,25-29.9,Below 130
+SYN01645,26,Male,31.8,99,110,91,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN01646,38,Male,23.8,86,113,79,Low,No,No,0,30-44,18.5-24.9,Below 130
+SYN01647,41,Female,33.0,79,122,77,Low,Yes,No,0,30-44,30+,Below 130
+SYN01648,63,Male,19.6,66,112,95,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01649,84,Male,21.0,105,139,101,Moderate,No,Yes,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01650,74,Female,31.2,71,97,72,Low,No,No,0,60+,30+,Below 130
+SYN01651,30,Female,36.2,84,98,78,Moderate,Yes,No,0,30-44,30+,Below 130
+SYN01652,19,Female,30.1,101,120,85,High,No,Yes,0,18-29,30+,Below 130
+SYN01653,21,Female,27.3,75,123,87,Low,No,No,0,18-29,25-29.9,Below 130
+SYN01654,58,Female,16.1,123,100,75,Low,No,No,0,45-59,Below 18.5,Below 130
+SYN01655,28,Male,17.0,133,115,104,Moderate,No,Yes,0,18-29,Below 18.5,Below 130
+SYN01656,33,Male,28.2,97,119,86,Low,Yes,No,0,30-44,25-29.9,Below 130
+SYN01657,75,Male,25.6,100,119,87,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01658,77,Female,21.7,127,129,102,Moderate,No,No,1,60+,18.5-24.9,Below 130
+SYN01659,75,Male,27.8,92,114,76,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01660,35,Female,28.1,90,153,80,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01661,60,Female,32.4,146,135,66,Moderate,No,Yes,1,60+,30+,Elevated systolic (130-139)
+SYN01662,59,Male,28.2,137,111,79,Moderate,No,No,0,45-59,25-29.9,Below 130
+SYN01663,30,Male,33.9,129,128,63,Low,No,Yes,0,30-44,30+,Below 130
+SYN01664,55,Female,27.5,138,128,90,Low,Yes,Yes,0,45-59,25-29.9,Below 130
+SYN01665,53,Female,26.9,65,148,86,Moderate,No,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN01666,44,Male,33.0,150,115,78,Low,No,No,1,30-44,30+,Below 130
+SYN01667,69,Male,22.4,123,140,80,Low,No,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01668,64,Female,42.1,140,127,90,Low,No,No,0,60+,30+,Below 130
+SYN01669,54,Male,29.5,123,153,67,Moderate,Yes,Yes,0,45-59,25-29.9,Higher systolic (140+)
+SYN01670,67,Male,29.5,113,149,83,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01671,69,Female,30.2,104,130,89,Moderate,No,Yes,1,60+,30+,Elevated systolic (130-139)
+SYN01672,56,Male,37.3,122,121,60,Moderate,No,No,0,45-59,30+,Below 130
+SYN01673,36,Male,31.6,103,135,89,Moderate,No,No,0,30-44,30+,Elevated systolic (130-139)
+SYN01674,69,Male,19.2,136,123,61,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01675,66,Female,34.8,68,156,80,High,No,No,0,60+,30+,Higher systolic (140+)
+SYN01676,84,Female,25.7,97,127,67,Low,No,No,0,60+,25-29.9,Below 130
+SYN01677,28,Male,28.1,169,119,98,High,Yes,No,0,18-29,25-29.9,Below 130
+SYN01678,46,Male,20.8,94,118,67,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01679,80,Female,30.2,105,104,61,Low,No,Yes,0,60+,30+,Below 130
+SYN01680,52,Male,24.1,87,136,83,Moderate,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01681,82,Male,28.0,121,111,76,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01682,18,Female,26.0,91,146,63,Moderate,No,Yes,0,18-29,25-29.9,Higher systolic (140+)
+SYN01683,20,Male,37.5,107,103,87,Moderate,No,Yes,0,18-29,30+,Below 130
+SYN01684,72,Female,37.8,136,128,57,Moderate,No,No,0,60+,30+,Below 130
+SYN01685,42,Female,27.7,92,147,69,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01686,53,Female,27.8,134,87,74,High,No,Yes,0,45-59,25-29.9,Below 130
+SYN01687,47,Female,25.6,135,162,91,Low,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01688,45,Male,33.3,142,118,97,Moderate,No,No,0,45-59,30+,Below 130
+SYN01689,81,Female,25.8,116,129,94,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01690,24,Male,25.3,203,136,79,Moderate,Yes,No,0,18-29,25-29.9,Elevated systolic (130-139)
+SYN01691,70,Female,32.6,142,139,52,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01692,78,Male,24.7,121,131,86,Moderate,Yes,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01693,62,Female,27.3,87,144,99,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01694,44,Male,19.3,109,135,96,Low,No,No,0,30-44,18.5-24.9,Elevated systolic (130-139)
+SYN01695,28,Male,31.2,152,158,87,Low,No,No,0,18-29,30+,Higher systolic (140+)
+SYN01696,64,Male,37.6,160,135,67,Moderate,No,Yes,1,60+,30+,Elevated systolic (130-139)
+SYN01697,49,Female,31.3,153,161,75,Low,No,No,0,45-59,30+,Higher systolic (140+)
+SYN01698,28,Female,35.1,134,142,104,Low,No,No,0,18-29,30+,Higher systolic (140+)
+SYN01699,42,Female,23.1,77,93,64,Low,No,No,0,30-44,18.5-24.9,Below 130
+SYN01700,83,Female,28.7,126,173,67,Moderate,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01701,36,Female,22.6,77,116,92,High,Yes,Yes,0,30-44,18.5-24.9,Below 130
+SYN01702,30,Male,26.3,70,153,76,Moderate,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01703,64,Female,31.5,119,126,67,Low,Yes,No,1,60+,30+,Below 130
+SYN01704,31,Female,28.0,127,145,99,High,No,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01705,80,Female,20.2,137,114,87,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01706,76,Male,20.7,126,137,76,High,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01707,84,Male,20.3,127,121,67,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01708,80,Male,30.1,84,154,106,Low,No,No,0,60+,30+,Higher systolic (140+)
+SYN01709,34,Female,38.2,109,134,81,Moderate,No,Yes,0,30-44,30+,Elevated systolic (130-139)
+SYN01710,32,Female,34.6,70,143,98,Low,No,No,0,30-44,30+,Higher systolic (140+)
+SYN01711,41,Male,17.6,65,87,92,Moderate,No,No,0,30-44,Below 18.5,Below 130
+SYN01712,49,Male,34.9,133,124,75,Low,Yes,Yes,1,45-59,30+,Below 130
+SYN01713,77,Female,32.4,91,133,75,High,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01714,67,Female,19.5,136,130,98,Moderate,No,Yes,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01715,61,Female,25.9,143,143,99,High,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01716,77,Male,33.2,95,119,58,High,No,No,0,60+,30+,Below 130
+SYN01717,61,Female,30.4,129,127,88,Low,No,No,0,60+,30+,Below 130
+SYN01718,43,Male,20.7,93,147,80,Moderate,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01719,46,Male,30.7,65,85,69,High,No,Yes,0,45-59,30+,Below 130
+SYN01720,53,Male,16.4,115,137,84,Moderate,No,No,0,45-59,Below 18.5,Elevated systolic (130-139)
+SYN01721,24,Male,26.3,99,120,65,Low,No,No,0,18-29,25-29.9,Below 130
+SYN01722,68,Female,33.4,100,110,75,Low,No,Yes,0,60+,30+,Below 130
+SYN01723,62,Male,27.6,167,132,71,Low,No,Yes,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01724,67,Female,24.9,69,148,75,High,Yes,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01725,54,Female,32.1,123,145,80,Moderate,No,Yes,0,45-59,30+,Higher systolic (140+)
+SYN01726,71,Female,32.6,84,124,69,Moderate,No,No,0,60+,30+,Below 130
+SYN01727,82,Female,34.3,137,142,100,High,Yes,No,0,60+,30+,Higher systolic (140+)
+SYN01728,56,Female,32.0,120,142,87,Low,No,Yes,0,45-59,30+,Higher systolic (140+)
+SYN01729,48,Female,33.1,123,124,103,Moderate,No,No,0,45-59,30+,Below 130
+SYN01730,25,Female,31.3,86,114,79,Low,No,No,0,18-29,30+,Below 130
+SYN01731,70,Female,28.9,91,115,74,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN01732,79,Female,28.0,138,141,102,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01733,65,Female,26.3,162,125,74,Low,No,Yes,0,60+,25-29.9,Below 130
+SYN01734,76,Male,21.2,125,107,79,Moderate,No,No,0,60+,18.5-24.9,Below 130
+SYN01735,76,Female,22.5,87,96,90,Moderate,No,Yes,0,60+,18.5-24.9,Below 130
+SYN01736,72,Female,26.0,121,141,66,Low,No,No,0,60+,25-29.9,Higher systolic (140+)
+SYN01737,52,Female,28.8,180,116,90,Low,Yes,No,0,45-59,25-29.9,Below 130
+SYN01738,24,Female,35.0,115,132,88,Moderate,No,Yes,0,18-29,30+,Elevated systolic (130-139)
+SYN01739,18,Male,27.3,153,148,96,Low,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN01740,31,Male,32.7,91,102,92,High,No,No,0,30-44,30+,Below 130
+SYN01741,47,Male,33.1,111,125,97,High,No,Yes,0,45-59,30+,Below 130
+SYN01742,68,Male,26.3,129,123,80,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01743,48,Female,30.6,123,133,71,Moderate,No,Yes,0,45-59,30+,Elevated systolic (130-139)
+SYN01744,19,Male,26.2,91,148,106,Moderate,No,No,0,18-29,25-29.9,Higher systolic (140+)
+SYN01745,32,Female,34.4,89,102,63,Moderate,No,No,0,30-44,30+,Below 130
+SYN01746,84,Male,30.8,140,136,64,High,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01747,85,Female,21.3,145,145,88,High,No,No,1,60+,18.5-24.9,Higher systolic (140+)
+SYN01748,43,Male,28.3,154,123,100,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN01749,72,Female,36.1,163,124,83,Moderate,No,No,0,60+,30+,Below 130
+SYN01750,66,Male,26.6,116,134,93,High,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01751,81,Female,29.8,103,132,57,Low,No,No,0,60+,25-29.9,Elevated systolic (130-139)
+SYN01752,78,Male,30.3,150,136,75,Moderate,No,No,0,60+,30+,Elevated systolic (130-139)
+SYN01753,60,Male,22.1,132,136,59,Moderate,No,No,0,60+,18.5-24.9,Elevated systolic (130-139)
+SYN01754,44,Male,30.2,84,108,90,Moderate,No,No,0,30-44,30+,Below 130
+SYN01755,60,Female,20.3,83,144,62,Moderate,Yes,Yes,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01756,39,Female,24.2,126,147,66,Low,No,Yes,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01757,41,Male,33.1,107,129,87,Low,No,No,0,30-44,30+,Below 130
+SYN01758,59,Female,29.4,111,99,94,Moderate,Yes,Yes,0,45-59,25-29.9,Below 130
+SYN01759,56,Female,25.9,142,124,79,High,No,Yes,0,45-59,25-29.9,Below 130
+SYN01760,57,Female,29.8,133,129,88,High,No,No,0,45-59,25-29.9,Below 130
+SYN01761,44,Female,27.2,149,105,87,Moderate,No,No,0,30-44,25-29.9,Below 130
+SYN01762,45,Female,27.6,65,120,78,Low,Yes,No,0,45-59,25-29.9,Below 130
+SYN01763,18,Female,30.9,119,101,68,Moderate,No,No,0,18-29,30+,Below 130
+SYN01764,58,Male,23.7,131,137,88,Moderate,No,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01765,57,Male,27.7,69,129,88,Moderate,Yes,No,0,45-59,25-29.9,Below 130
+SYN01766,81,Female,25.9,94,96,92,Moderate,Yes,Yes,0,60+,25-29.9,Below 130
+SYN01767,52,Female,19.3,88,132,85,Low,Yes,No,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01768,49,Female,22.7,113,125,67,Moderate,No,No,0,45-59,18.5-24.9,Below 130
+SYN01769,22,Male,35.7,158,135,89,Moderate,Yes,Yes,0,18-29,30+,Elevated systolic (130-139)
+SYN01770,31,Female,29.5,169,119,81,Moderate,No,Yes,0,30-44,25-29.9,Below 130
+SYN01771,40,Male,20.6,89,112,75,High,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01772,43,Male,19.5,127,112,77,Moderate,Yes,Yes,0,30-44,18.5-24.9,Below 130
+SYN01773,42,Male,26.9,128,116,73,High,No,Yes,0,30-44,25-29.9,Below 130
+SYN01774,44,Female,35.6,123,126,92,Moderate,No,No,0,30-44,30+,Below 130
+SYN01775,70,Male,26.5,123,129,64,Moderate,No,Yes,0,60+,25-29.9,Below 130
+SYN01776,26,Male,34.3,121,123,69,High,Yes,No,0,18-29,30+,Below 130
+SYN01777,40,Male,29.3,159,118,77,High,No,No,0,30-44,25-29.9,Below 130
+SYN01778,29,Male,30.0,143,120,100,High,Yes,No,0,18-29,25-29.9,Below 130
+SYN01779,38,Male,20.6,82,171,94,High,No,No,0,30-44,18.5-24.9,Higher systolic (140+)
+SYN01780,64,Female,32.4,134,112,61,Moderate,No,No,1,60+,30+,Below 130
+SYN01781,21,Male,25.8,137,116,97,Low,No,No,0,18-29,25-29.9,Below 130
+SYN01782,41,Male,32.0,121,185,97,Moderate,Yes,No,0,30-44,30+,Higher systolic (140+)
+SYN01783,19,Female,23.3,144,134,67,High,No,No,0,18-29,18.5-24.9,Elevated systolic (130-139)
+SYN01784,82,Female,28.4,117,101,51,Moderate,No,No,0,60+,25-29.9,Below 130
+SYN01785,67,Male,29.3,118,141,80,Moderate,No,Yes,0,60+,25-29.9,Higher systolic (140+)
+SYN01786,34,Female,26.7,115,110,94,High,Yes,No,0,30-44,25-29.9,Below 130
+SYN01787,31,Female,29.6,65,142,100,High,Yes,No,0,30-44,25-29.9,Higher systolic (140+)
+SYN01788,24,Male,26.1,110,122,71,High,No,No,0,18-29,25-29.9,Below 130
+SYN01789,50,Male,24.1,93,118,102,Moderate,No,Yes,0,45-59,18.5-24.9,Below 130
+SYN01790,69,Male,35.8,79,155,54,Moderate,No,No,0,60+,30+,Higher systolic (140+)
+SYN01791,57,Female,33.0,152,136,77,High,No,No,0,45-59,30+,Elevated systolic (130-139)
+SYN01792,77,Female,23.5,126,144,76,Low,Yes,No,0,60+,18.5-24.9,Higher systolic (140+)
+SYN01793,41,Male,30.5,111,134,95,Low,No,Yes,0,30-44,30+,Elevated systolic (130-139)
+SYN01794,36,Male,23.6,96,118,97,High,No,Yes,0,30-44,18.5-24.9,Below 130
+SYN01795,50,Female,21.3,120,137,92,Moderate,No,Yes,0,45-59,18.5-24.9,Elevated systolic (130-139)
+SYN01796,31,Female,32.9,140,148,65,Moderate,No,Yes,0,30-44,30+,Higher systolic (140+)
+SYN01797,84,Female,18.6,89,128,91,Low,No,No,0,60+,18.5-24.9,Below 130
+SYN01798,30,Male,32.3,112,158,87,Moderate,No,No,0,30-44,30+,Higher systolic (140+)
+SYN01799,50,Female,26.2,136,141,61,High,No,No,0,45-59,25-29.9,Higher systolic (140+)
+SYN01800,53,Male,26.4,65,130,56,Moderate,No,No,0,45-59,25-29.9,Elevated systolic (130-139)
